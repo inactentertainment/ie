@@ -4,6 +4,7 @@ on:
     paths:
       - '.github/workflows/browser-acceptance-series.yml'
       - 'productions/screenplays/the-lives-we-inherit/index.html'
+      - 'productions/screenplays/the-lives-we-inherit/story-experience/**'
   workflow_dispatch:
 permissions:
   contents: read
@@ -175,3 +176,53 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node /tmp/series-test/producer-check.cjs
+
+      - name: Validate illustrated story experience and 72 scene interactions
+        env:
+          NODE_PATH: /tmp/series-test/node_modules
+        run: |
+          cat >/tmp/series-test/story-experience-check.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const base='https://ieplr.com/productions/screenplays/the-lives-we-inherit/story-experience/';
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              for(const width of [1440,390]){
+                const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
+                const errors=[];page.on('pageerror',e=>errors.push(e.message));
+                const home=await page.goto(base,{waitUntil:'domcontentloaded'});
+                if(home.status()!==200)throw Error('Illustrated portal HTTP '+home.status());
+                if((await page.locator('.cards a[href^="episode-"]').count())!==6)throw Error('Six episodes missing from story home');
+                if(!(await page.locator('body').innerText()).includes('alternative Bennett-family'))throw Error('Version disclaimer missing');
+                await page.locator('#menu-toggle').click();
+                if((await page.locator('#menu-toggle').getAttribute('aria-expanded'))!=='true')throw Error('Story dropdown not working');
+                await page.keyboard.press('Escape');
+                if((await page.locator('#menu-toggle').getAttribute('aria-expanded'))!=='false')throw Error('Story dropdown escape not working');
+                for(let i=1;i<=6;i++){
+                  const id=String(i).padStart(2,'0');
+                  const resp=await page.goto(base+'episode-'+id+'.html',{waitUntil:'domcontentloaded'});
+                  if(resp.status()!==200)throw Error('Episode '+id+' HTTP '+resp.status());
+                  if((await page.locator('details.beat').count())!==12)throw Error('Episode '+id+' expected 12 beats');
+                  await page.locator('[data-accordion="open"]').click();
+                  if((await page.locator('details.beat[open]').count())!==12)throw Error('Expand-all failed in '+id);
+                  await page.locator('[data-accordion="close"]').click();
+                  if((await page.locator('details.beat[open]').count())!==0)throw Error('Collapse-all failed in '+id);
+                  const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));
+                  if(size.scroll>size.width+3)throw Error('Overflow episode '+id+' '+JSON.stringify(size));
+                }
+                for(const file of ['relationships.html','revelations.html','art-direction.html','featured-scenes.html']){
+                  const resp=await page.goto(base+file,{waitUntil:'domcontentloaded'});
+                  if(resp.status()!==200)throw Error(file+' HTTP '+resp.status());
+                  const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));
+                  if(size.scroll>size.width+3)throw Error(file+' overflow '+JSON.stringify(size));
+                }
+                const alt=await page.locator('body').innerText();
+                if(!alt.includes('Clara')&&!alt.includes('Original'))throw Error('Signature scene text missing');
+                if(errors.length)throw Error('Story page errors: '+errors.join('; '));
+                console.log('PASS story experience '+width+'px: 6 episodes, 72 beats, menus, accordions, relationship/reveal/art/featured pages, no overflow');
+                await page.close();
+              }
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/series-test/story-experience-check.cjs
