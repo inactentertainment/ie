@@ -583,7 +583,7 @@ document.getElementById('detailMain').innerHTML='<div class="cast-grid">'+cards+
 document.getElementById('detailSide').hidden=false;
 document.getElementById('detailSide').innerHTML='<h3>Browse characters</h3>'+[...new Set(characterSlots.map(t=>t[0]))].map((v,i)=>'<button data-cast-group="'+i+'">'+v+'</button>').join('');
 }
-function renderCharacters(){if(location.hash==='#characters-archive'){renderCharactersArchive();return;}document.getElementById('detailMain').innerHTML='<div class="section-extension"><h3>Episode-based Character Directory</h3><p>Explore the illustrated cast, family connections and detailed profiles.</p><a class="materials-secondary" href="'+base+'characters-color.html">Open Character Directory</a></div><div class="section-extension"><h3>Original Portrait Collection</h3><a class="materials-secondary" href="'+base+'index.html#characters-archive">View Black &amp; White Gallery</a></div>';document.getElementById('detailSide').hidden=true;}
+function renderCharacters(){if(location.hash==='#characters-archive'){renderCharactersArchive();return;}location.replace(base+'characters-color.html');}
 let activeCharacter=-1, portraitPreviousFocus=null;
 function showCharacter(index){
 if(index<0||index>=characterSlots.length)return;
