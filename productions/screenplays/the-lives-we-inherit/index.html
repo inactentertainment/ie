@@ -562,9 +562,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .entry-button:is(:hover,:focus-visible)::before{animation:entry-shimmer .86s ease-out both}
 @keyframes entry-shimmer{to{transform:translateX(116%)}}
 .entry-button svg{width:1.1em;height:1.1em;flex:none}
-.entry-book{margin:0;min-width:0}
+.entry-book{width:min(100%,590px);margin:0 auto;min-width:0}
 .entry-book img{
-  display:block;width:100%;aspect-ratio:1 / 1.04;object-fit:cover;object-position:center;
+  display:block;width:100%;height:auto;aspect-ratio:1 / 1.04;object-fit:cover;object-position:center;
   mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),
     linear-gradient(to bottom,#000 87%,transparent);mask-composite:intersect;
 }
