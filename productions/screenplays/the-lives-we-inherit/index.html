@@ -588,7 +588,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .entry-button:is(:hover,:focus-visible){transform:none}
   .entry-button:is(:hover,:focus-visible)::before{animation:none}
 }
- </style></head><body>
+ 
+/* Mobile-first entrance: stacked title and original hardcover artwork. */
+main:has(#home:not([hidden])){min-height:0!important}
+#home.hero{min-height:0!important;display:grid;place-items:start center;padding:clamp(16px,2.4vw,28px) 12px 10px!important}
+#home.hero[hidden]{display:none}
+#home .hero-inner{width:min(100%,1000px);padding:0!important}
+#home .entry-main{grid-template-columns:minmax(0,1fr);justify-items:center;gap:4px}
+#home .entry-copy{width:100%;padding:0}
+#home .entry-ornament{width:min(74%,440px);margin-bottom:5px}
+#home .star{width:clamp(26px,4vw,42px);height:clamp(26px,4vw,42px)}
+#home .eyebrow{font-size:clamp(12px,2.5vw,19px)}
+#home .entry-title{font-size:clamp(42px,10vw,76px);margin-top:8px;line-height:.96}
+#home .entry-button{margin-top:14px;min-height:44px;padding:10px 24px;font-size:clamp(11px,2.8vw,15px)}
+#home .entry-book{width:min(100%,760px);margin:0 auto}
+#home .entry-book img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 3%,#000 94%,transparent);mask-composite:intersect}
+body:has(#home:not([hidden])) footer{padding-top:12px;padding-bottom:12px}
+@media(min-width:700px) and (min-height:600px){
+ #home .entry-book{width:min(100%,900px,max(440px,calc((100svh - 365px)*1.5)))}
+}
+@media(max-width:350px){#home .entry-title{font-size:clamp(34px,11vw,42px)}}
+
+</style></head><body>
 <header><a class="brand" href="/productions/screenplays/the-lives-we-inherit/" aria-label="InAct Entertainment — series home"><img src="/assets/ie-banner.svg" alt="InAct Entertainment original logo"></a>
 <div class="actions"><button class="sound" id="sound" aria-label="Open soundtrack" aria-controls="soundtrackPanel" aria-expanded="false"><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i></span><span class="tooltip" aria-hidden="true">Soundtrack</span></button><button class="menu-trigger" id="menuBtn" type="button" aria-label="Open series navigation" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="tooltip" aria-hidden="true">Menu</span></button></div></header>
 <section id="soundtrackPanel" class="soundtrack-panel" hidden aria-label="The Lives We Inherit soundtrack">
