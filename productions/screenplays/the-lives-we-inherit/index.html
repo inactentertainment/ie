@@ -491,28 +491,100 @@ footer a:hover,footer a:focus-visible{color:#fff}
 /* Final release QA: prevent the main wrapper from adding an empty viewport below Explore */
 main:has(#explore:not([hidden])){min-height:0!important}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e9edf5;outline-offset:4px} @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-/* Keep the hardcover visible on the opening screen while its edges blend into the site. */
-#home.hero{background:#000;padding:28px 16px 34px}
+/* The series entrance uses the same two-column composition on desktop and phones. */
+#home.hero{padding:clamp(28px,5vw,70px) clamp(15px,3vw,44px) clamp(27px,4vw,55px)}
 #home.hero::before,#home.hero::after{display:none}
-#home .hero-inner{width:min(1180px,100%);padding:0}
-#home .star{width:clamp(35px,5vw,49px);height:clamp(35px,5vw,49px);margin-bottom:12px}
-#home .hero-book{position:relative;width:min(640px,100%);margin:2px auto 1px;filter:none}
-#home .eyebrow{max-width:100%;font-size:clamp(10px,1.3vw,12px);line-height:1.5;letter-spacing:.21em}
-.hero-book img{display:block;width:100%;height:clamp(220px,44svh,425px);object-fit:contain;
-  mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,#000 90%,transparent);mask-composite:intersect}
-#home .tagline{margin:4px auto 19px;font-size:clamp(16px,2.15vw,29px);line-height:1.3;text-wrap:balance}
-#home .hero-actions{margin-bottom:14px}
-#home .hero-legacy{margin:0 0 8px;color:#d8dbe2;font:14px/1.4 Georgia,serif}
-#home .micro{margin:0;color:#a5a5ad}
-@media(min-width:840px){#home .tagline{white-space:nowrap}}
+#home .hero-inner{
+  width:min(1430px,100%);padding:0;isolation:isolate;
+}
+#home .hero-inner::before{
+  content:"";position:absolute;inset:-8% -3%;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 24% 46%,#54565d66 0%,#33363c38 33%,transparent 67%),
+    radial-gradient(ellipse at 85% 76%,#a4a8b51e 0%,transparent 43%);
+}
+.entry-main{
+  display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);
+  align-items:center;gap:clamp(0px,1.3vw,19px);
+}
+.entry-copy{min-width:0;padding:0 clamp(0px,1vw,15px)}
+.entry-ornament{
+  display:flex;align-items:center;justify-content:center;gap:clamp(5px,1.1vw,18px);
+  width:min(82%,550px);margin:0 auto clamp(5px,1vw,14px);
+}
+.entry-ornament::before,.entry-ornament::after{
+  content:"";height:2px;flex:1;
+  background:linear-gradient(90deg,transparent,#a0a3aa 75%,#fafbfc);
+  box-shadow:0 3px 7px #0008;
+}
+.entry-ornament::after{transform:scaleX(-1)}
+#home .star{
+  width:clamp(20px,5.1vw,61px);height:clamp(20px,5.1vw,61px);
+  margin:0;flex:none;animation:none;filter:drop-shadow(0 4px 8px #000b);
+}
+#home .eyebrow{
+  color:#e2e3e7;font:clamp(9px,1.65vw,23px)/1.3 Georgia,serif;
+  letter-spacing:.26em;text-shadow:0 2px 5px #000;
+}
+#home .entry-title{
+  margin:clamp(10px,1.85vw,28px) 0 0;
+  font:italic clamp(24px,6.65vw,108px)/.95 Georgia,'Times New Roman',serif;
+  letter-spacing:-.075em;
+  background:linear-gradient(178deg,#fff 6%,#e4e6eb 33%,#878b95 55%,#e0e2e8 75%,#9a9da8 100%);
+  background-clip:text;color:transparent;filter:drop-shadow(0 5px 3px #000a);
+  padding:0 .06em .13em;
+}
+.entry-title span{display:block;white-space:nowrap}
+.entry-button{
+  position:relative;isolation:isolate;overflow:hidden;display:inline-flex;
+  align-items:center;justify-content:center;gap:clamp(6px,1vw,15px);
+  margin-top:clamp(24px,4vw,56px);
+  min-height:56px;padding:clamp(13px,1.6vw,24px) clamp(21px,3.6vw,56px);
+  border:3px solid #15171b;border-radius:999px;color:#111317;
+  background:linear-gradient(175deg,#fcfcfd 4%,#d8dbe2 22%,#969ba6 51%,#eff0f3 79%,#c8ccd4 100%);
+  box-shadow:0 0 0 1px #a0a4ae,0 0 0 3px #696c7540,
+    inset 0 0 0 1px #ffffffc9,inset 0 2px 4px #ffffffa6,inset 0 -2px 3px #51555d66,
+    0 8px 15px #000c,0 0 20px #a9afb755;
+  font:700 clamp(11px,1.45vw,20px)/1.12 Arial,sans-serif;
+  letter-spacing:.09em;text-transform:uppercase;white-space:nowrap;
+  transition:transform .32s cubic-bezier(.24,1.65,.46,1),box-shadow .25s;
+}
+.entry-button::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(110deg,transparent 24%,#fff9 50%,transparent 76%);
+  transform:translateX(-116%);
+}
+.entry-button:is(:hover,:focus-visible){
+  transform:translateY(-5px) scale(1.045);
+  box-shadow:0 0 0 1px #e2e5ec,0 0 0 3px #9398a540,
+    inset 0 0 0 1px #fff,inset 0 2px 5px #fff9,
+    0 14px 20px #000d,0 0 24px #c9ccd870;
+}
+.entry-button:is(:hover,:focus-visible)::before{animation:entry-shimmer .86s ease-out both}
+@keyframes entry-shimmer{to{transform:translateX(116%)}}
+.entry-button svg{width:1.1em;height:1.1em;flex:none}
+.entry-book{margin:0;min-width:0}
+.entry-book img{
+  display:block;width:100%;aspect-ratio:1 / 1.04;object-fit:cover;object-position:center;
+  mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),
+    linear-gradient(to bottom,#000 87%,transparent);mask-composite:intersect;
+}
+#home .tagline{
+  width:min(100%,1100px);margin:clamp(17px,3.4vw,47px) auto 0;
+  color:#d6d8de;font-size:clamp(14px,2vw,25px);line-height:1.35;text-wrap:balance;
+}
 @media(max-width:550px){
-  #home.hero{padding:23px 14px 30px}
-  #home .hero-book{width:min(455px,100%);margin:3px auto}
-  .hero-book img{height:auto}
-  #home .tagline{max-width:32ch;font-size:clamp(14px,4vw,19px);margin-bottom:15px}
-  #home .hero-actions .explore{width:auto;align-self:center;padding:11px 20px}
-  #home .hero-legacy{font-size:12px}
-  #home .micro{font-size:9px}
+  #home.hero{padding-inline:12px}
+  #home .eyebrow{letter-spacing:.16em}
+  #home .entry-title{font-size:clamp(24px,7.5vw,42px)}
+  .entry-button{gap:5px;min-height:44px;margin-top:19px;padding:8px 10px;
+    font-size:clamp(10px,2.5vw,13px);letter-spacing:.05em}
+  .entry-book img{aspect-ratio:.79 / 1}
+  #home .tagline{width:min(100%,40ch);margin-top:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  .entry-button{transition:none}
+  .entry-button:is(:hover,:focus-visible){transform:none}
+  .entry-button:is(:hover,:focus-visible)::before{animation:none}
 }
  </style></head><body>
 <header><a class="brand" href="/productions/screenplays/the-lives-we-inherit/" aria-label="InAct Entertainment — series home"><img src="/assets/ie-banner.svg" alt="InAct Entertainment original logo"></a>
@@ -525,7 +597,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </section>
 <nav id="menu" class="menu" hidden aria-label="All pages"><div class="menu-label">Explore the project</div><div id="menuItems"></div></nav>
 <main>
-<section id="home" class="page hero"><div class="hero-inner"><div class="star" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#8b93a5"/><stop offset=".72" stop-color="#f4f6fd"/><stop offset="1" stop-color="#7d879a"/></linearGradient></defs><path fill="url(#metal)" d="M50 3 61 35 96 35 68 56 79 91 50 70 21 91 32 56 4 35 39 35Z"/><path fill="none" stroke="#fff" stroke-opacity=".55" d="M50 12 59 38 87 38 64 55 73 82 50 65 27 82 36 55 13 38 41 38Z"/></svg></div><div class="eyebrow">An Original Limited Series</div><h1 id="heroTitle" class="hero-book" tabindex="-1" aria-label="The Lives We Inherit"><img src="assets/hardcover-hero.webp" alt="" width="1536" height="1024" fetchpriority="high"/></h1><p class="tagline">Two centuries, interconnected lives, a family discovers truths that change everything.</p><div class="hero-actions"><button class="explore" data-nav="explore">Explore the Series</button></div><p class="hero-legacy">One Family Legacy</p><div class="micro">A project by InAct Entertainment</div></div></section>
+<section id="home" class="page hero"><div class="hero-inner">
+  <div class="entry-main">
+    <div class="entry-copy">
+      <div class="entry-ornament" aria-hidden="true"><div class="star" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#8b93a5"/><stop offset=".72" stop-color="#f4f6fd"/><stop offset="1" stop-color="#7d879a"/></linearGradient></defs><path fill="url(#metal)" d="M50 3 61 35 96 35 68 56 79 91 50 70 21 91 32 56 4 35 39 35Z"/><path fill="none" stroke="#fff" stroke-opacity=".55" d="M50 12 59 38 87 38 64 55 73 82 50 65 27 82 36 55 13 38 41 38Z"/></svg></div></div>
+      <div class="eyebrow">Original Series</div>
+      <h1 id="heroTitle" class="entry-title" tabindex="-1"><span>The Lives</span> <span>We Inherit</span></h1>
+      <button class="entry-button" type="button" data-nav="explore">Read the Series
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h17m-6-6 6 6-6 6"/></svg>
+      </button>
+    </div>
+    <figure class="entry-book"><img src="assets/hardcover-hero.webp" alt="" width="1536" height="1024" fetchpriority="high"/></figure>
+  </div>
+  <p class="tagline">Two centuries, interconnected lives, a family discovers a truth that changed everything.</p>
+</div></section>
 <section id="explore" class="page collection" hidden><button type="button" class="explore-back" data-nav="home">← Back to the opening</button><div class="section-heading"><div class="eyebrow screenplay-series-title">Screenplay 001 · The Lives We Inherit · Presentation</div><h2 id="exploreTitle" tabindex="-1">Every life leaves a trace.</h2><p>Explore the people, vision, timeline, and unfolding story.</p></div><nav class="producer-path" aria-label="Explore five sections"><div class="path-steps"><button type="button" data-nav="concept"><b>01</b> Story</button><button type="button" data-nav="characters"><b>02</b> People</button><button type="button" data-nav="episodes"><b>03</b> Episodes</button><button type="button" data-nav="visual"><b>04</b> Vision</button><button type="button" data-nav="screenplays"><b>05</b> Materials</button></div></nav></section>
 <section id="detail" class="page detail" hidden><div class="detail-navline"><button class="back" data-nav="explore">← Explore the series</button><div class="detail-utilities"><span class="detail-counter" id="detailCounter" aria-live="off"></span><button id="copySectionLink" class="share-section" type="button" title="Copy direct link to this section" aria-label="Copy section link">Copy section link</button></div></div><div class="eyebrow" id="detailEyebrow">Series presentation</div><h2 id="detailTitle" tabindex="-1"></h2><p class="detail-lead" id="detailLead"></p><div class="detail-grid"><div id="detailMain"></div><aside class="side" id="detailSide"></aside></div></section>
 </main><footer><span>© <span id="year"></span> InAct Entertainment LLC</span><span>Original Limited Series</span></footer><div class="curtain" id="curtain" aria-hidden="true"></div><dialog id="characterDialog" class="character-dialog" aria-labelledby="characterDetailName"><div class="portrait-dialog-body"><div class="portrait-dialog-top"><span class="portrait-kicker">THE LIVES WE INHERIT · CHARACTERS</span><button type="button" id="characterClose" class="portrait-close" aria-label="Close character portrait">×</button></div><div class="portrait-view"><img id="characterDetailImage" alt=""><div id="characterDetailFallback" class="portrait-fallback" hidden></div></div><h3 id="characterDetailName"></h3><p id="characterDetailGroup"></p><p id="characterDetailDescription" class="character-detail-description"></p><div class="portrait-controls"><button type="button" id="characterPrev" aria-label="Previous character">← Previous</button><button type="button" id="characterNext" aria-label="Next character">Next →</button></div></div></dialog>
