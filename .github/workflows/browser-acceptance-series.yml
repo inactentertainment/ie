@@ -4,6 +4,7 @@ on:
     paths:
       - '.github/workflows/browser-acceptance-series.yml'
       - 'productions/screenplays/the-lives-we-inherit/index.html'
+      - 'productions/screenplays/the-lives-we-inherit/characters-color.html'
       - 'productions/screenplays/the-lives-we-inherit/story-experience/**'
   workflow_dispatch:
 permissions:
@@ -48,7 +49,16 @@ jobs:
                 page.on('pageerror',e=>errors.push(e.message));
                 const r=await page.goto(site,{waitUntil:'domcontentloaded',timeout:30000});
                 if(r.status()!==200)throw Error('Page failed: '+r.status());
-                await page.locator('#home .hero-actions [data-nav="explore"]').click();
+                await page.locator('#home .entry-book img').waitFor();
+                await page.locator('#home .entry-book img').evaluate(img=>img.decode());
+                const hero=await page.evaluate(()=>{
+                  const rect=s=>document.querySelector(s).getBoundingClientRect();
+                  return {button:rect('.entry-button').bottom,book:rect('.entry-book').top,footer:rect('footer').top,footerBottom:rect('footer').bottom,footerHeight:rect('footer').height,viewport:innerHeight,scroll:document.documentElement.scrollWidth,width:innerWidth};
+                });
+                if(hero.book<hero.button-2)throw Error('Book not stacked beneath button '+JSON.stringify(hero));
+                if(hero.footerHeight>48||hero.footerBottom<hero.viewport-3||hero.scroll>hero.width+3)throw Error('Landing layout regression '+JSON.stringify(hero));
+                console.log('PASS landing layout '+width+'px '+JSON.stringify(hero));
+                await page.locator('#home .entry-button[data-nav="explore"]').click();
                 await page.locator('#explore:not([hidden])').waitFor();
                 if(await page.locator('#explore .tiles, #explore .collection-end').count())throw Error('Duplicated tiles/footer callout remain');
                 if((await page.locator('#explore .path-steps button').count())!==5)throw Error('Expected five movements');
@@ -59,36 +69,40 @@ jobs:
                 if(width===1440&&!layout.every((v,i)=>i===0||Math.abs(v.y-layout[0].y)<4))throw Error('Five movements not in one desktop row');
                 await page.locator('#explore .explore-back').click();
                 await page.locator('#home:not([hidden])').waitFor();
-                if((await page.locator('#home .hero-actions button').count())!==1)throw Error('Home still has duplicate Read the Story');
-                await page.locator('#home .hero-actions [data-nav="explore"]').click();
+                if((await page.locator('#home .entry-button').count())!==1)throw Error('Home still has duplicate Read the Story');
+                await page.locator('#home .entry-button[data-nav="explore"]').click();
                 await page.locator('#explore:not([hidden])').waitFor();
                 await page.locator('.path-steps [data-nav="characters"]').click();
-                await page.locator('.cast-card').first().waitFor();
-                if(!page.url().endsWith('#characters'))throw Error('Character section hash missing: '+page.url());
-                await page.reload({waitUntil:'domcontentloaded'});
-                await page.locator('.cast-card').first().waitFor();
-                if((await page.locator('#detailTitle').innerText())!=='Characters')throw Error('Shared character URL did not survive refresh');
-                if(await page.locator('footer a').count())throw Error('Unexpected footer link');
-
-                const cards=await page.locator('.cast-card').count();
-                if(cards!==25)throw Error('Expected 25 cards; found '+cards);
-                await page.locator('.cast-card img').evaluateAll(xs=>xs.forEach(x=>x.loading='eager'));await page.waitForFunction(()=>Array.from(document.querySelectorAll('.cast-card img')).every(x=>x.complete),{timeout:25000});const broken=await page.locator('.cast-card img').evaluateAll(xs=>xs.map((x,i)=>x.naturalWidth===0?i+1:null).filter(Boolean));
+                await page.waitForURL('**/characters-color.html');
+                await page.locator('main article').first().waitFor();
+                if((await page.locator('main article').count())!==76)throw Error('Expected 76 character profiles');
+                if((await page.locator('main>h1').innerText())!=='The Characters')throw Error('Incorrect character heading');
+                if(await page.locator('.directory-count').count())throw Error('Obsolete directory introduction remains');
+                const buttons=await page.locator('nav a').evaluateAll(xs=>xs.map(x=>{const r=x.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}}));
+                if(buttons.length!==7||buttons.slice(1).some(b=>Math.abs(b.w-buttons[1].w)>2||Math.abs(b.h-buttons[1].h)>2))throw Error('Unequal episode buttons');
+                if(width===390&&!(buttons[0].w>buttons[1].w&&buttons[1].y===buttons[2].y&&buttons[3].y===buttons[4].y&&buttons[5].y===buttons[6].y&&buttons[1].y<buttons[3].y&&buttons[3].y<buttons[5].y))throw Error('Incorrect mobile episode rows');
+                await page.locator('nav a[href="#episode-6"]').click();
+                if(!page.url().endsWith('#episode-6'))throw Error('Episode anchor failed');
+                await page.locator('main article img').evaluateAll(xs=>xs.forEach(x=>x.loading='eager'));
+                await page.waitForFunction(()=>Array.from(document.querySelectorAll('main article img')).every(x=>x.complete),{},{timeout:45000});
+                const broken=await page.locator('main article img').evaluateAll(xs=>xs.filter(x=>!x.naturalWidth).map(x=>x.getAttribute('src')));
                 if(broken.length)throw Error('Portraits not loaded: '+broken.join(','));
-                await page.locator('.cast-card').nth(20).click();
-                await page.locator('#characterDialog[open]').waitFor();
-                if(!(await page.locator('#characterDetailName').innerText()).includes('Enslaved Mother'))throw Error('Character 21 mismatched');
-                await page.locator('#characterNext').click();
-                if(!(await page.locator('#characterDetailName').innerText()).includes('Enslaved Father'))throw Error('Next character failed');
-                await page.locator('#characterClose').click();
-                if(await page.locator('#characterDialog').evaluate(x=>x.open))throw Error('Portrait viewer did not close');
+                await page.locator('main article summary').first().click();
+                if(!(await page.locator('main article details').first().evaluate(x=>x.open)))throw Error('Profile did not open');
+                await page.locator('main article summary').first().click();
+                if(await page.locator('main article details').first().evaluate(x=>x.open))throw Error('Profile did not close');
+                if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Character directory overflow');
+                await page.locator('nav a').first().click();
+                await page.locator('#home:not([hidden])').waitFor();
+                await page.locator('#home .entry-button[data-nav="explore"]').click();
+                await page.locator('#explore:not([hidden])').waitFor();
                 await page.locator('#menuBtn').click();
                 if((await page.locator('#menuBtn').getAttribute('aria-expanded'))!=='true')throw Error('Nav did not open');
                 await page.keyboard.press('Escape');
                 if((await page.locator('#menuBtn').getAttribute('aria-expanded'))!=='false')throw Error('Escape did not close nav');
-                await page.locator('#detail .back[data-nav="explore"]').click();
                 await page.locator('.path-steps [data-nav="screenplays"]').click();
                 const materialLinks=await page.locator('.screenplay-actions a.silver-action').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
-                if(materialLinks.length!==3)throw Error('Expected pitch deck, Bible and story');
+                if(!['producer-pitch-deck.html','series-bible.html','story-brief.html'].every(name=>materialLinks.some(href=>href.endsWith(name))))throw Error('Missing essential producer documents');
                 for(const href of materialLinks){const doc=await page.request.get(new URL(href,site).href);if(doc.status()!==200)throw Error('Material not published: '+href+' '+doc.status());}
                 await page.locator('.materials-extra [data-nav="about"]').click();
                 await page.locator('#inquiryForm').waitFor();
@@ -101,7 +115,7 @@ jobs:
                 const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:window.innerWidth}));
                 if(size.scroll>size.width+3)throw Error('Horizontal overflow '+JSON.stringify(size));
                 if(errors.length)throw Error('Browser JS errors: '+errors.join('; '));
-                console.log('PASS: '+width+'px: 25 portraits, next/close viewer, menu escape, pitch documents, contact form, zero JS errors, no horizontal overflow');
+                console.log('PASS: '+width+'px: 76 character profiles, episode anchors and profile accordions, menu escape, pitch documents, contact form, zero JS errors, no horizontal overflow');
                 await page.close();
               }
               console.log('PASS: complete desktop/mobile browser checks');
