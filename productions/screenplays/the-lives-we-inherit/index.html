@@ -633,6 +633,10 @@ body:has(#home:not([hidden])) > footer{flex:none;padding:6px clamp(12px,4vw,36px
  #home .entry-book{width:min(100%,900px,max(350px,calc((100dvh - 335px)*1.15)))}
 }
 
+
+/* True black navigation with subtle platinum separator */
+body>header{background:#000!important;background-image:none!important;border-bottom:1px solid #62666e!important;box-shadow:0 2px 8px #bfc6d42b!important}
+body>header .brand,body>header .brand img,body>header .actions{background:#000!important;background-image:none!important}
 </style></head><body>
 <header><a class="brand" href="/productions/screenplays/the-lives-we-inherit/" aria-label="InAct Entertainment — series home"><img src="/assets/ie-banner.svg" alt="InAct Entertainment original logo"></a>
 <div class="actions"><button class="sound" id="sound" aria-label="Open soundtrack" aria-controls="soundtrackPanel" aria-expanded="false"><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i></span><span class="tooltip" aria-hidden="true">Soundtrack</span></button><button class="menu-trigger" id="menuBtn" type="button" aria-label="Open series navigation" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="tooltip" aria-hidden="true">Menu</span></button></div></header>
