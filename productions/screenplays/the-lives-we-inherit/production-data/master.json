@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "The Lives We Inherit",
-  "status": "initial source inventory; canon reconciliation pending; not yet wired to rendering",
+  "status": "Initial registry with scene IDs; canon reconciliation, dependency mapping and automatic synchronization pending",
   "source": "characters-color.html",
   "characters": [
     {
@@ -1410,35 +1410,317 @@
     {
       "id": "LWI-E01",
       "outline": "episode-01.html",
-      "script": "pilot-script.html"
+      "script": "pilot-script.html",
+      "scenes": [
+        {
+          "id": "LWI-E01-S01",
+          "title": "01 · Inside His Mind",
+          "source": "episode-01.html#scene-1"
+        },
+        {
+          "id": "LWI-E01-S02",
+          "title": "02 · The Encounter",
+          "source": "episode-01.html#scene-2"
+        },
+        {
+          "id": "LWI-E01-S03",
+          "title": "03 · The Brown Household",
+          "source": "episode-01.html#scene-3"
+        },
+        {
+          "id": "LWI-E01-S04",
+          "title": "04 · The Woman Who Brushes Her Hair",
+          "source": "episode-01.html#scene-4"
+        },
+        {
+          "id": "LWI-E01-S05",
+          "title": "05 · Before the Children",
+          "source": "episode-01.html#scene-5"
+        },
+        {
+          "id": "LWI-E01-S06",
+          "title": "06 · Birth",
+          "source": "episode-01.html#scene-6"
+        },
+        {
+          "id": "LWI-E01-S07",
+          "title": "07 · A Father Disappears",
+          "source": "episode-01.html#scene-7"
+        },
+        {
+          "id": "LWI-E01-S08",
+          "title": "08 · The Condition",
+          "source": "episode-01.html#scene-8"
+        },
+        {
+          "id": "LWI-E01-S09",
+          "title": "09 · Giving Them Up",
+          "source": "episode-01.html#scene-9"
+        },
+        {
+          "id": "LWI-E01-S10",
+          "title": "10 · The Unanswered Question",
+          "source": "episode-01.html#scene-10"
+        },
+        {
+          "id": "LWI-E01-S11",
+          "title": "11 · The Encounter, Continued",
+          "source": "episode-01.html#scene-11"
+        }
+      ]
     },
     {
       "id": "LWI-E02",
       "outline": "episode-02.html",
-      "script": "episode-02-script.html"
+      "script": "episode-02-script.html",
+      "scenes": [
+        {
+          "id": "LWI-E02-S01",
+          "title": "01 · Winston's Side",
+          "source": "episode-02.html#scene-1"
+        },
+        {
+          "id": "LWI-E02-S02",
+          "title": "02 · Raymond and the Land",
+          "source": "episode-02.html#scene-2"
+        },
+        {
+          "id": "LWI-E02-S03",
+          "title": "03 · The Household",
+          "source": "episode-02.html#scene-3"
+        },
+        {
+          "id": "LWI-E02-S04",
+          "title": "04 · The Boundary",
+          "source": "episode-02.html#scene-4"
+        },
+        {
+          "id": "LWI-E02-S05",
+          "title": "05 · 1824",
+          "source": "episode-02.html#scene-5"
+        },
+        {
+          "id": "LWI-E02-S06",
+          "title": "06 · The Next Generation",
+          "source": "episode-02.html#scene-6"
+        },
+        {
+          "id": "LWI-E02-S07",
+          "title": "07 · Young Winston",
+          "source": "episode-02.html#scene-7"
+        },
+        {
+          "id": "LWI-E02-S08",
+          "title": "08 · Two Families",
+          "source": "episode-02.html#scene-8"
+        },
+        {
+          "id": "LWI-E02-S09",
+          "title": "09 · A Future of Their Own",
+          "source": "episode-02.html#scene-9"
+        }
+      ]
     },
     {
       "id": "LWI-E03",
       "outline": "episode-03.html",
-      "script": null
+      "script": null,
+      "scenes": [
+        {
+          "id": "LWI-E03-S01",
+          "title": "01 · A Place of Their Own",
+          "source": "episode-03.html#scene-1"
+        },
+        {
+          "id": "LWI-E03-S02",
+          "title": "02 · The Restaurant",
+          "source": "episode-03.html#scene-2"
+        },
+        {
+          "id": "LWI-E03-S03",
+          "title": "03 · Two Marriages",
+          "source": "episode-03.html#scene-3"
+        },
+        {
+          "id": "LWI-E03-S04",
+          "title": "04 · Robert's Trouble",
+          "source": "episode-03.html#scene-4"
+        },
+        {
+          "id": "LWI-E03-S05",
+          "title": "05 · The Request",
+          "source": "episode-03.html#scene-5"
+        },
+        {
+          "id": "LWI-E03-S06",
+          "title": "06 · Audrey's Answer",
+          "source": "episode-03.html#scene-6"
+        },
+        {
+          "id": "LWI-E03-S07",
+          "title": "07 · The Sale",
+          "source": "episode-03.html#scene-7"
+        },
+        {
+          "id": "LWI-E03-S08",
+          "title": "08 · Afterward",
+          "source": "episode-03.html#scene-8"
+        },
+        {
+          "id": "LWI-E03-S09",
+          "title": "09 · The Fracture",
+          "source": "episode-03.html#scene-9"
+        }
+      ]
     },
     {
       "id": "LWI-E04",
       "outline": "episode-04.html",
-      "script": null
+      "script": null,
+      "scenes": [
+        {
+          "id": "LWI-E04-S01",
+          "title": "01 · A Different Home",
+          "source": "episode-04.html#scene-1"
+        },
+        {
+          "id": "LWI-E04-S02",
+          "title": "02 · Four Different Lives",
+          "source": "episode-04.html#scene-2"
+        },
+        {
+          "id": "LWI-E04-S03",
+          "title": "03 · The Weight of Expectation",
+          "source": "episode-04.html#scene-3"
+        },
+        {
+          "id": "LWI-E04-S04",
+          "title": "04 · What We Cannot Fix",
+          "source": "episode-04.html#scene-4"
+        },
+        {
+          "id": "LWI-E04-S05",
+          "title": "05 · A Mother's World",
+          "source": "episode-04.html#scene-5"
+        },
+        {
+          "id": "LWI-E04-S06",
+          "title": "06 · The Boy Watching",
+          "source": "episode-04.html#scene-6"
+        },
+        {
+          "id": "LWI-E04-S07",
+          "title": "07 · Becoming a Father",
+          "source": "episode-04.html#scene-7"
+        },
+        {
+          "id": "LWI-E04-S08",
+          "title": "08 · The Classroom",
+          "source": "episode-04.html#scene-8"
+        }
+      ]
     },
     {
       "id": "LWI-E05",
       "outline": "episode-05.html",
-      "script": null
+      "script": null,
+      "scenes": [
+        {
+          "id": "LWI-E05-S01",
+          "title": "01 · Ordinary Promise",
+          "source": "episode-05.html#scene-1"
+        },
+        {
+          "id": "LWI-E05-S02",
+          "title": "02 · Something Different",
+          "source": "episode-05.html#scene-2"
+        },
+        {
+          "id": "LWI-E05-S03",
+          "title": "03 · Trying to Help",
+          "source": "episode-05.html#scene-3"
+        },
+        {
+          "id": "LWI-E05-S04",
+          "title": "04 · The Daughter's Life",
+          "source": "episode-05.html#scene-4"
+        },
+        {
+          "id": "LWI-E05-S05",
+          "title": "05 · Leaving the Classroom",
+          "source": "episode-05.html#scene-5"
+        },
+        {
+          "id": "LWI-E05-S06",
+          "title": "06 · The Work Nobody Sees",
+          "source": "episode-05.html#scene-6"
+        },
+        {
+          "id": "LWI-E05-S07",
+          "title": "07 · Back to the Room",
+          "source": "episode-05.html#scene-7"
+        },
+        {
+          "id": "LWI-E05-S08",
+          "title": "08 · The Unwritten Future",
+          "source": "episode-05.html#scene-8"
+        }
+      ]
     },
     {
       "id": "LWI-E06",
       "outline": "episode-06.html",
-      "script": null
+      "script": null,
+      "scenes": [
+        {
+          "id": "LWI-E06-S01",
+          "title": "01 · An Imagined Tomorrow",
+          "source": "episode-06.html#scene-1"
+        },
+        {
+          "id": "LWI-E06-S02",
+          "title": "02 · The Structure of Care",
+          "source": "episode-06.html#scene-2"
+        },
+        {
+          "id": "LWI-E06-S03",
+          "title": "03 · His Own Life",
+          "source": "episode-06.html#scene-3"
+        },
+        {
+          "id": "LWI-E06-S04",
+          "title": "04 · The Conversation They Needed",
+          "source": "episode-06.html#scene-4"
+        },
+        {
+          "id": "LWI-E06-S05",
+          "title": "05 · The Legacy in Practice",
+          "source": "episode-06.html#scene-5"
+        },
+        {
+          "id": "LWI-E06-S06",
+          "title": "06 · The Birth",
+          "source": "episode-06.html#scene-6"
+        },
+        {
+          "id": "LWI-E06-S07",
+          "title": "07 · The Blessing",
+          "source": "episode-06.html#scene-7"
+        }
+      ]
     }
   ],
-  "revisionLog": [],
+  "revisionLog": [
+    {
+      "date": "2026-12-06",
+      "change": "Imported scene identifiers from six current episode outlines; character naming review requested; no narrative alterations.",
+      "areas": {
+        "episodes": "registry updated",
+        "characters": "names unchanged; author review pending",
+        "other": "no creative changes"
+      }
+    }
+  ],
   "conflicts": [
     {
       "area": "visual-story",
