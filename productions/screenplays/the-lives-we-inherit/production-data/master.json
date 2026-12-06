@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "The Lives We Inherit",
-  "status": "Initial registry with scene IDs; canon reconciliation, dependency mapping and automatic synchronization pending",
+  "status": "Scene-character and soundtrack dependency registry seeded; author naming review and synchronization enforcement pending",
   "source": "characters-color.html",
   "characters": [
     {
@@ -19,7 +19,12 @@
         "Episode appearances": "1, 5, 6 (working plan)",
         "Scene placement": "1:1, 1:10",
         "Proposed Performer — Dream Cast": "Kelvin Harrison Jr.; Actor known for Waves, Luce and Chevalier."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S01",
+        "LWI-E01-S10"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C002",
@@ -36,7 +41,12 @@
         "Episode appearances": "1–4 (working plan)",
         "Scene placement": "1:2, 1:11",
         "Proposed Performer — Dream Cast": "Troian Bellisario; Actor known for Pretty Little Liars."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S02",
+        "LWI-E01-S11"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C003",
@@ -53,7 +63,12 @@
         "Episode appearances": "1–4 (working plan)",
         "Scene placement": "1:2, 1:11",
         "Proposed Performer — Dream Cast": "Boris Kodjoe; Actor known for Soul Food and Station 19."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S02",
+        "LWI-E01-S11"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C004",
@@ -70,7 +85,14 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:3–4, 1:9–10",
         "Proposed Performer — Dream Cast": "Vivien Lyra Blair; Provisional age-specific screen reference; confirm age and availability at casting."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S03",
+        "LWI-E01-S04",
+        "LWI-E01-S09",
+        "LWI-E01-S10"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C005",
@@ -87,7 +109,13 @@
         "Episode appearances": "1–3 (working plan)",
         "Scene placement": "1:3, 1:7, 1:9",
         "Proposed Performer — Dream Cast": "Taylor Zakhar Perez; Actor known for Red, White &amp; Royal Blue; proposed adult visual reference."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S03",
+        "LWI-E01-S07",
+        "LWI-E01-S09"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C006",
@@ -104,7 +132,17 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:4–10",
         "Proposed Performer — Dream Cast": "Jessica Chastain; Academy Award-winning actor known for The Eyes of Tammy Faye."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S04",
+        "LWI-E01-S05",
+        "LWI-E01-S06",
+        "LWI-E01-S07",
+        "LWI-E01-S08",
+        "LWI-E01-S09",
+        "LWI-E01-S10"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C007",
@@ -121,7 +159,12 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:5, 1:7 (absence)",
         "Proposed Performer — Dream Cast": "Martin Sensmeier; Actor known for The Magnificent Seven and 1883."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S05",
+        "LWI-E01-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C008",
@@ -138,7 +181,12 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:3, 1:9",
         "Proposed Performer — Dream Cast": "Denzel Washington; Academy Award-winning actor known for Fences and Malcolm X."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S03",
+        "LWI-E01-S09"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C009",
@@ -155,7 +203,14 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:3–4, 1:9–10",
         "Proposed Performer — Dream Cast": "Angela Bassett; Acclaimed actor known for What's Love Got to Do with It and Black Panther."
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S03",
+        "LWI-E01-S04",
+        "LWI-E01-S09",
+        "LWI-E01-S10"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C010",
@@ -172,7 +227,12 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:6, 1:8",
         "Proposed Performer — Dream Cast": "Daniel Brühl; Actor known for Rush and Good Bye, Lenin!"
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S06",
+        "LWI-E01-S08"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C011",
@@ -189,7 +249,12 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:1, 1:10",
         "Proposed Performer — Dream Cast": "Uzo Aduba; Orange Is the New Black; In Treatment"
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S01",
+        "LWI-E01-S10"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C012",
@@ -206,7 +271,11 @@
         "Episode appearances": "1 (working plan)",
         "Scene placement": "1:6",
         "Proposed Performer — Dream Cast": "Adjoa Andoh; Bridgerton; Doctor Who"
-      }
+      },
+      "sceneIds": [
+        "LWI-E01-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C013",
@@ -223,7 +292,13 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:2–4",
         "Proposed Performer — Dream Cast": "Harry Lennix; Actor known for The Five Heartbeats and The Blacklist; provisional casting."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S02",
+        "LWI-E02-S03",
+        "LWI-E02-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C014",
@@ -240,7 +315,9 @@
         "Episode appearances": "Proposed (working plan)",
         "Scene placement": "Not yet assigned",
         "Proposed Performer — Dream Cast": "Wentworth Miller; Actor known for Prison Break and The Human Stain."
-      }
+      },
+      "sceneIds": [],
+      "sceneAssignmentStatus": "unassigned or requires review"
     },
     {
       "id": "LWI-C015",
@@ -257,7 +334,13 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:2–4",
         "Proposed Performer — Dream Cast": "Jay Reeves; Actor known for Safety and All American."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S02",
+        "LWI-E02-S03",
+        "LWI-E02-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C016",
@@ -274,7 +357,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:3",
         "Proposed Performer — Dream Cast": "CCH Pounder; Provisional dramatic casting reference."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S03"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C017",
@@ -291,7 +378,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:3",
         "Proposed Performer — Dream Cast": "Ashton Sanders; Actor known for Moonlight and Native Son."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S03"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C018",
@@ -308,7 +399,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:4",
         "Proposed Performer — Dream Cast": "Matthew McConaughey; Dallas Buyers Club; Interstellar"
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C019",
@@ -325,7 +420,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:5",
         "Proposed Performer — Dream Cast": "Josh Brolin; Actor known for No Country for Old Men and Milk."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C020",
@@ -342,7 +441,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:5",
         "Proposed Performer — Dream Cast": "David Strathairn; Provisional period-drama casting reference."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C021",
@@ -359,7 +462,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:5",
         "Proposed Performer — Dream Cast": "Viola Davis; EGOT-winning actor known for Fences and The Woman King."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C022",
@@ -376,7 +483,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:5",
         "Proposed Performer — Dream Cast": "Forest Whitaker; Academy Award-winning actor known for The Last King of Scotland."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C023",
@@ -393,7 +504,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:5",
         "Proposed Performer — Dream Cast": "Juliano Valdi; Provisional youth reference; avoid duplicate casting with Young Protagonist unless intentional."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C024",
@@ -410,7 +525,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:5",
         "Proposed Performer — Dream Cast": "Trevante Rhodes; Actor known for Moonlight and Bird Box."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C025",
@@ -427,7 +546,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:6",
         "Proposed Performer — Dream Cast": "Gugu Mbatha-Raw; Belle; Beyond the Lights"
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C026",
@@ -444,7 +567,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:6",
         "Proposed Performer — Dream Cast": "Karis Musongole; Provisional youth reference; review age and avoid duplicate casting."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C027",
@@ -461,7 +588,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:7",
         "Proposed Performer — Dream Cast": "Michael B. Jordan; Actor known for Creed, Fruitvale Station and Sinners; age fit remains to be reviewed."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C028",
@@ -478,7 +609,11 @@
         "Episode appearances": "2 (working plan)",
         "Scene placement": "2:7",
         "Proposed Performer — Dream Cast": "Jay Reeves; Provisional performer; review overlap with Young Farm Relative."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C029",
@@ -495,7 +630,11 @@
         "Episode appearances": "2–3 (working plan)",
         "Scene placement": "2:8",
         "Proposed Performer — Dream Cast": "Tessa Thompson; Actor known for Creed and Passing."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S08"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C030",
@@ -512,7 +651,11 @@
         "Episode appearances": "2, 4–6 (working plan)",
         "Scene placement": "2:9",
         "Proposed Performer — Dream Cast": "Rick Fox; Former NBA player and actor known for He Got Game and Oz; Idris Elba is a dramatic alternative."
-      }
+      },
+      "sceneIds": [
+        "LWI-E02-S09"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C031",
@@ -529,7 +672,12 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:2, 7 (proposed)",
         "Proposed Performer — Dream Cast": "Winston Duke; Black Panther; Us"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S02",
+        "LWI-E03-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C032",
@@ -546,7 +694,12 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:2, 7 (proposed)",
         "Proposed Performer — Dream Cast": "Jurnee Smollett; Lovecraft Country; Eve’s Bayou"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S02",
+        "LWI-E03-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C033",
@@ -563,7 +716,11 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:2 (proposed)",
         "Proposed Performer — Dream Cast": "Giancarlo Esposito; Do the Right Thing; Breaking Bad"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S02"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C034",
@@ -580,7 +737,11 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:4 (proposed)",
         "Proposed Performer — Dream Cast": "Oscar Isaac; Inside Llewyn Davis; A Most Violent Year"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C035",
@@ -597,7 +758,12 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:4–5 (proposed)",
         "Proposed Performer — Dream Cast": "Laura Linney; Ozark; The Savages"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S04",
+        "LWI-E03-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C036",
@@ -614,7 +780,11 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:7 (proposed)",
         "Proposed Performer — Dream Cast": "Bryan Cranston; Breaking Bad; Trumbo"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C037",
@@ -631,7 +801,12 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:3, 9 (proposed)",
         "Proposed Performer — Dream Cast": "Ruth Negga; Passing; Loving"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S03",
+        "LWI-E03-S09"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C038",
@@ -648,7 +823,12 @@
         "Episode appearances": "3 (proposed)",
         "Scene placement": "3:2, 7 (proposed)",
         "Proposed Performer — Dream Cast": "Colman Domingo; Rustin; Sing Sing"
-      }
+      },
+      "sceneIds": [
+        "LWI-E03-S02",
+        "LWI-E03-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C039",
@@ -665,7 +845,12 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:1–2 (proposed)",
         "Proposed Performer — Dream Cast": "Amani Diggs · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S01",
+        "LWI-E04-S02"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C040",
@@ -682,7 +867,14 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:1–4 (proposed)",
         "Proposed Performer — Dream Cast": "Kevin Punch II · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S01",
+        "LWI-E04-S02",
+        "LWI-E04-S03",
+        "LWI-E04-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C041",
@@ -699,7 +891,14 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:1–4 (proposed)",
         "Proposed Performer — Dream Cast": "Karis Musongole · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S01",
+        "LWI-E04-S02",
+        "LWI-E04-S03",
+        "LWI-E04-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C042",
@@ -716,7 +915,14 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:1–4 (proposed)",
         "Proposed Performer — Dream Cast": "Artis Cameron Gray · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S01",
+        "LWI-E04-S02",
+        "LWI-E04-S03",
+        "LWI-E04-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C043",
@@ -733,7 +939,12 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:5–6 (proposed)",
         "Proposed Performer — Dream Cast": "Sanaa Lathan; Love &amp; Basketball; The Best Man"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S05",
+        "LWI-E04-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C044",
@@ -750,7 +961,13 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:3–5 (proposed)",
         "Proposed Performer — Dream Cast": "Sterling K. Brown · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S03",
+        "LWI-E04-S04",
+        "LWI-E04-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C045",
@@ -767,7 +984,13 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:3–5 (proposed)",
         "Proposed Performer — Dream Cast": "Regina Hall · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S03",
+        "LWI-E04-S04",
+        "LWI-E04-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C046",
@@ -784,7 +1007,13 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:3–5 (proposed)",
         "Proposed Performer — Dream Cast": "Brian Tyree Henry · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S03",
+        "LWI-E04-S04",
+        "LWI-E04-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C047",
@@ -801,7 +1030,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:6 (proposed)",
         "Proposed Performer — Dream Cast": "Juliano Valdi · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C048",
@@ -818,7 +1051,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:7 (proposed)",
         "Proposed Performer — Dream Cast": "Yahya Abdul-Mateen II; Watchmen; The Trial of the Chicago 7"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C049",
@@ -835,7 +1072,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:7 (proposed)",
         "Proposed Performer — Dream Cast": "Teyonah Parris; If Beale Street Could Talk; WandaVision"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C050",
@@ -852,7 +1093,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:7 (proposed)",
         "Proposed Performer — Dream Cast": "Nicole Beharie; Miss Juneteenth; Sleepy Hollow"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C051",
@@ -869,7 +1114,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:7 (proposed)",
         "Proposed Performer — Dream Cast": "Nevaeh Thompson · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C052",
@@ -886,7 +1135,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:7 (proposed)",
         "Proposed Performer — Dream Cast": "Open infant casting"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C053",
@@ -903,7 +1156,11 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:8 (proposed)",
         "Proposed Performer — Dream Cast": "Leah Sava Jeffries · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S08"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C054",
@@ -920,7 +1177,11 @@
         "Episode appearances": "4–5 (proposed)",
         "Scene placement": "4:8 (proposed)",
         "Proposed Performer — Dream Cast": "Jeffrey Wright; American Fiction; The Batman"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S08"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C055",
@@ -937,7 +1198,11 @@
         "Episode appearances": "4–5 (proposed)",
         "Scene placement": "4:8 (proposed)",
         "Proposed Performer — Dream Cast": "Regina King; If Beale Street Could Talk; Watchmen"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S08"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C056",
@@ -954,7 +1219,12 @@
         "Episode appearances": "4 (proposed)",
         "Scene placement": "4:6–7 (proposed)",
         "Proposed Performer — Dream Cast": "Ashton Sanders; Moonlight; Native Son"
-      }
+      },
+      "sceneIds": [
+        "LWI-E04-S06",
+        "LWI-E04-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C057",
@@ -971,7 +1241,11 @@
         "Episode appearances": "5 (proposed)",
         "Scene placement": "5:1 (proposed)",
         "Proposed Performer — Dream Cast": "KJ Fisher · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S01"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C058",
@@ -988,7 +1262,12 @@
         "Episode appearances": "5 (proposed)",
         "Scene placement": "5:2–3 (proposed)",
         "Proposed Performer — Dream Cast": "Lonnie Chavis · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S02",
+        "LWI-E05-S03"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C059",
@@ -1005,7 +1284,11 @@
         "Episode appearances": "5–6 (proposed)",
         "Scene placement": "5:4 (proposed); Episode 6 birth sequence",
         "Proposed Performer — Dream Cast": "Keke Palmer; Akeelah and the Bee; Nope"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C060",
@@ -1022,7 +1305,12 @@
         "Episode appearances": "5–6 (proposed)",
         "Scene placement": "5:3, 6 (proposed)",
         "Proposed Performer — Dream Cast": "Nia Long; The Best Man; Boyz n the Hood"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S03",
+        "LWI-E05-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C061",
@@ -1039,7 +1327,11 @@
         "Episode appearances": "5 (proposed)",
         "Scene placement": "5:3 (proposed)",
         "Proposed Performer — Dream Cast": "Mahershala Ali; Moonlight; Green Book"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S03"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C062",
@@ -1056,7 +1348,12 @@
         "Episode appearances": "5–6 (proposed)",
         "Scene placement": "5:3, 7 (proposed)",
         "Proposed Performer — Dream Cast": "Danielle Brooks · Portrait inspiration; Additional suggestion: Uzo Aduba; Orange Is the New Black; In Treatment"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S03",
+        "LWI-E05-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C063",
@@ -1073,7 +1370,11 @@
         "Episode appearances": "5–6 (proposed)",
         "Scene placement": "5:7 (proposed)",
         "Proposed Performer — Dream Cast": "Jharrel Jerome; When They See Us; Moonlight"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C064",
@@ -1090,7 +1391,11 @@
         "Episode appearances": "5–6 (proposed)",
         "Scene placement": "5:6 (proposed)",
         "Proposed Performer — Dream Cast": "Sterling K. Brown; This Is Us; American Fiction"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C065",
@@ -1107,7 +1412,11 @@
         "Episode appearances": "5 (proposed)",
         "Scene placement": "5:4 (proposed)",
         "Proposed Performer — Dream Cast": "Ayo Edebiri; The Bear; Bottoms"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S04"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C066",
@@ -1124,7 +1433,11 @@
         "Episode appearances": "5 (proposed)",
         "Scene placement": "5:5 (proposed)",
         "Proposed Performer — Dream Cast": "Dominique Thorne · Portrait inspiration"
-      }
+      },
+      "sceneIds": [
+        "LWI-E05-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C067",
@@ -1141,7 +1454,17 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:1–7 (proposed)",
         "Proposed Performer — Dream Cast": "Rick Fox; Idris Elba remains an alternative; He Got Game; Oz / Luther; The Wire"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S01",
+        "LWI-E06-S02",
+        "LWI-E06-S03",
+        "LWI-E06-S04",
+        "LWI-E06-S05",
+        "LWI-E06-S06",
+        "LWI-E06-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C068",
@@ -1158,7 +1481,11 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:1 (proposed)",
         "Proposed Performer — Dream Cast": "Don Cheadle; Hotel Rwanda; House of Lies"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S01"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C069",
@@ -1175,7 +1502,11 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:2 (proposed)",
         "Proposed Performer — Dream Cast": "Viola Davis — alternate only; Alfre Woodard preferred; Clemency; Cross Creek"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S02"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C070",
@@ -1192,7 +1523,11 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:2 (proposed)",
         "Proposed Performer — Dream Cast": "David Oyelowo; Selma; The Butler"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S02"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C071",
@@ -1209,7 +1544,12 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:2, 5 (proposed)",
         "Proposed Performer — Dream Cast": "Danai Gurira; Black Panther; The Walking Dead"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S02",
+        "LWI-E06-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C072",
@@ -1226,7 +1566,12 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:3, 5 (proposed)",
         "Proposed Performer — Dream Cast": "Da’Vine Joy Randolph · Portrait inspiration; Additional suggestion: Brian Tyree Henry; Causeway; Atlanta"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S03",
+        "LWI-E06-S05"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C073",
@@ -1243,7 +1588,12 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:6–7 (proposed)",
         "Proposed Performer — Dream Cast": "Trevante Rhodes; Provisional performer; review overlap with other roles."
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S06",
+        "LWI-E06-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C074",
@@ -1260,7 +1610,11 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:6 (proposed)",
         "Proposed Performer — Dream Cast": "Sandra Oh; Grey’s Anatomy; Killing Eve"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C075",
@@ -1277,7 +1631,11 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:6 (proposed)",
         "Proposed Performer — Dream Cast": "Wunmi Mosaku; His House; Lovecraft Country"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S06"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     },
     {
       "id": "LWI-C076",
@@ -1294,7 +1652,12 @@
         "Episode appearances": "6 (proposed)",
         "Scene placement": "6:6–7 (proposed)",
         "Proposed Performer — Dream Cast": "Open infant casting"
-      }
+      },
+      "sceneIds": [
+        "LWI-E06-S06",
+        "LWI-E06-S07"
+      ],
+      "sceneAssignmentStatus": "provisional; imported from gallery"
     }
   ],
   "areas": [
@@ -1415,57 +1778,144 @@
         {
           "id": "LWI-E01-S01",
           "title": "01 · Inside His Mind",
-          "source": "episode-01.html#scene-1"
+          "source": "episode-01.html#scene-1",
+          "characterIds": [
+            "LWI-C001",
+            "LWI-C011"
+          ],
+          "cueIds": [
+            "LWI-M002"
+          ]
         },
         {
           "id": "LWI-E01-S02",
           "title": "02 · The Encounter",
-          "source": "episode-01.html#scene-2"
+          "source": "episode-01.html#scene-2",
+          "characterIds": [
+            "LWI-C002",
+            "LWI-C003"
+          ],
+          "cueIds": [
+            "LWI-M003"
+          ]
         },
         {
           "id": "LWI-E01-S03",
           "title": "03 · The Brown Household",
-          "source": "episode-01.html#scene-3"
+          "source": "episode-01.html#scene-3",
+          "characterIds": [
+            "LWI-C004",
+            "LWI-C005",
+            "LWI-C008",
+            "LWI-C009"
+          ],
+          "cueIds": [
+            "LWI-M004"
+          ]
         },
         {
           "id": "LWI-E01-S04",
           "title": "04 · The Woman Who Brushes Her Hair",
-          "source": "episode-01.html#scene-4"
+          "source": "episode-01.html#scene-4",
+          "characterIds": [
+            "LWI-C004",
+            "LWI-C006",
+            "LWI-C009"
+          ],
+          "cueIds": [
+            "LWI-M001",
+            "LWI-M005"
+          ]
         },
         {
           "id": "LWI-E01-S05",
           "title": "05 · Before the Children",
-          "source": "episode-01.html#scene-5"
+          "source": "episode-01.html#scene-5",
+          "characterIds": [
+            "LWI-C006",
+            "LWI-C007"
+          ],
+          "cueIds": [
+            "LWI-M006"
+          ]
         },
         {
           "id": "LWI-E01-S06",
           "title": "06 · Birth",
-          "source": "episode-01.html#scene-6"
+          "source": "episode-01.html#scene-6",
+          "characterIds": [
+            "LWI-C006",
+            "LWI-C010",
+            "LWI-C012"
+          ],
+          "cueIds": [
+            "LWI-M008"
+          ]
         },
         {
           "id": "LWI-E01-S07",
           "title": "07 · A Father Disappears",
-          "source": "episode-01.html#scene-7"
+          "source": "episode-01.html#scene-7",
+          "characterIds": [
+            "LWI-C005",
+            "LWI-C006",
+            "LWI-C007"
+          ],
+          "cueIds": []
         },
         {
           "id": "LWI-E01-S08",
           "title": "08 · The Condition",
-          "source": "episode-01.html#scene-8"
+          "source": "episode-01.html#scene-8",
+          "characterIds": [
+            "LWI-C006",
+            "LWI-C010"
+          ],
+          "cueIds": []
         },
         {
           "id": "LWI-E01-S09",
           "title": "09 · Giving Them Up",
-          "source": "episode-01.html#scene-9"
+          "source": "episode-01.html#scene-9",
+          "characterIds": [
+            "LWI-C004",
+            "LWI-C005",
+            "LWI-C006",
+            "LWI-C008",
+            "LWI-C009"
+          ],
+          "cueIds": [
+            "LWI-M009"
+          ]
         },
         {
           "id": "LWI-E01-S10",
           "title": "10 · The Unanswered Question",
-          "source": "episode-01.html#scene-10"
+          "source": "episode-01.html#scene-10",
+          "characterIds": [
+            "LWI-C001",
+            "LWI-C004",
+            "LWI-C006",
+            "LWI-C009",
+            "LWI-C011"
+          ],
+          "cueIds": [
+            "LWI-M010",
+            "LWI-M011"
+          ]
         },
         {
           "id": "LWI-E01-S11",
           "title": "11 · The Encounter, Continued",
-          "source": "episode-01.html#scene-11"
+          "source": "episode-01.html#scene-11",
+          "characterIds": [
+            "LWI-C002",
+            "LWI-C003"
+          ],
+          "cueIds": [
+            "LWI-M007",
+            "LWI-M012"
+          ]
         }
       ]
     },
@@ -1477,47 +1927,114 @@
         {
           "id": "LWI-E02-S01",
           "title": "01 · Winston's Side",
-          "source": "episode-02.html#scene-1"
+          "source": "episode-02.html#scene-1",
+          "characterIds": [],
+          "cueIds": []
         },
         {
           "id": "LWI-E02-S02",
           "title": "02 · Raymond and the Land",
-          "source": "episode-02.html#scene-2"
+          "source": "episode-02.html#scene-2",
+          "characterIds": [
+            "LWI-C013",
+            "LWI-C015"
+          ],
+          "cueIds": [
+            "LWI-M013",
+            "LWI-M014"
+          ]
         },
         {
           "id": "LWI-E02-S03",
           "title": "03 · The Household",
-          "source": "episode-02.html#scene-3"
+          "source": "episode-02.html#scene-3",
+          "characterIds": [
+            "LWI-C013",
+            "LWI-C015",
+            "LWI-C016",
+            "LWI-C017"
+          ],
+          "cueIds": [
+            "LWI-M015"
+          ]
         },
         {
           "id": "LWI-E02-S04",
           "title": "04 · The Boundary",
-          "source": "episode-02.html#scene-4"
+          "source": "episode-02.html#scene-4",
+          "characterIds": [
+            "LWI-C013",
+            "LWI-C015",
+            "LWI-C018"
+          ],
+          "cueIds": [
+            "LWI-M016"
+          ]
         },
         {
           "id": "LWI-E02-S05",
           "title": "05 · 1824",
-          "source": "episode-02.html#scene-5"
+          "source": "episode-02.html#scene-5",
+          "characterIds": [
+            "LWI-C019",
+            "LWI-C020",
+            "LWI-C021",
+            "LWI-C022",
+            "LWI-C023",
+            "LWI-C024"
+          ],
+          "cueIds": [
+            "LWI-M017",
+            "LWI-M019",
+            "LWI-M020"
+          ]
         },
         {
           "id": "LWI-E02-S06",
           "title": "06 · The Next Generation",
-          "source": "episode-02.html#scene-6"
+          "source": "episode-02.html#scene-6",
+          "characterIds": [
+            "LWI-C025",
+            "LWI-C026"
+          ],
+          "cueIds": [
+            "LWI-M018",
+            "LWI-M021"
+          ]
         },
         {
           "id": "LWI-E02-S07",
           "title": "07 · Young Winston",
-          "source": "episode-02.html#scene-7"
+          "source": "episode-02.html#scene-7",
+          "characterIds": [
+            "LWI-C027",
+            "LWI-C028"
+          ],
+          "cueIds": [
+            "LWI-M022"
+          ]
         },
         {
           "id": "LWI-E02-S08",
           "title": "08 · Two Families",
-          "source": "episode-02.html#scene-8"
+          "source": "episode-02.html#scene-8",
+          "characterIds": [
+            "LWI-C029"
+          ],
+          "cueIds": [
+            "LWI-M023"
+          ]
         },
         {
           "id": "LWI-E02-S09",
           "title": "09 · A Future of Their Own",
-          "source": "episode-02.html#scene-9"
+          "source": "episode-02.html#scene-9",
+          "characterIds": [
+            "LWI-C030"
+          ],
+          "cueIds": [
+            "LWI-M024"
+          ]
         }
       ]
     },
@@ -1529,47 +2046,105 @@
         {
           "id": "LWI-E03-S01",
           "title": "01 · A Place of Their Own",
-          "source": "episode-03.html#scene-1"
+          "source": "episode-03.html#scene-1",
+          "characterIds": [],
+          "cueIds": [
+            "LWI-M026"
+          ]
         },
         {
           "id": "LWI-E03-S02",
           "title": "02 · The Restaurant",
-          "source": "episode-03.html#scene-2"
+          "source": "episode-03.html#scene-2",
+          "characterIds": [
+            "LWI-C031",
+            "LWI-C032",
+            "LWI-C033",
+            "LWI-C038"
+          ],
+          "cueIds": [
+            "LWI-M031"
+          ]
         },
         {
           "id": "LWI-E03-S03",
           "title": "03 · Two Marriages",
-          "source": "episode-03.html#scene-3"
+          "source": "episode-03.html#scene-3",
+          "characterIds": [
+            "LWI-C037"
+          ],
+          "cueIds": [
+            "LWI-M027",
+            "LWI-M032"
+          ]
         },
         {
           "id": "LWI-E03-S04",
           "title": "04 · Robert's Trouble",
-          "source": "episode-03.html#scene-4"
+          "source": "episode-03.html#scene-4",
+          "characterIds": [
+            "LWI-C034",
+            "LWI-C035"
+          ],
+          "cueIds": [
+            "LWI-M033",
+            "LWI-M034"
+          ]
         },
         {
           "id": "LWI-E03-S05",
           "title": "05 · The Request",
-          "source": "episode-03.html#scene-5"
+          "source": "episode-03.html#scene-5",
+          "characterIds": [
+            "LWI-C035"
+          ],
+          "cueIds": [
+            "LWI-M030"
+          ]
         },
         {
           "id": "LWI-E03-S06",
           "title": "06 · Audrey's Answer",
-          "source": "episode-03.html#scene-6"
+          "source": "episode-03.html#scene-6",
+          "characterIds": [],
+          "cueIds": [
+            "LWI-M028"
+          ]
         },
         {
           "id": "LWI-E03-S07",
           "title": "07 · The Sale",
-          "source": "episode-03.html#scene-7"
+          "source": "episode-03.html#scene-7",
+          "characterIds": [
+            "LWI-C031",
+            "LWI-C032",
+            "LWI-C036",
+            "LWI-C038"
+          ],
+          "cueIds": [
+            "LWI-M025",
+            "LWI-M029"
+          ]
         },
         {
           "id": "LWI-E03-S08",
           "title": "08 · Afterward",
-          "source": "episode-03.html#scene-8"
+          "source": "episode-03.html#scene-8",
+          "characterIds": [],
+          "cueIds": [
+            "LWI-M035"
+          ]
         },
         {
           "id": "LWI-E03-S09",
           "title": "09 · The Fracture",
-          "source": "episode-03.html#scene-9"
+          "source": "episode-03.html#scene-9",
+          "characterIds": [
+            "LWI-C037"
+          ],
+          "cueIds": [
+            "LWI-M036"
+          ]
         }
       ]
     },
@@ -1581,42 +2156,122 @@
         {
           "id": "LWI-E04-S01",
           "title": "01 · A Different Home",
-          "source": "episode-04.html#scene-1"
+          "source": "episode-04.html#scene-1",
+          "characterIds": [
+            "LWI-C039",
+            "LWI-C040",
+            "LWI-C041",
+            "LWI-C042"
+          ],
+          "cueIds": [
+            "LWI-M038"
+          ]
         },
         {
           "id": "LWI-E04-S02",
           "title": "02 · Four Different Lives",
-          "source": "episode-04.html#scene-2"
+          "source": "episode-04.html#scene-2",
+          "characterIds": [
+            "LWI-C039",
+            "LWI-C040",
+            "LWI-C041",
+            "LWI-C042"
+          ],
+          "cueIds": [
+            "LWI-M037",
+            "LWI-M039",
+            "LWI-M043"
+          ]
         },
         {
           "id": "LWI-E04-S03",
           "title": "03 · The Weight of Expectation",
-          "source": "episode-04.html#scene-3"
+          "source": "episode-04.html#scene-3",
+          "characterIds": [
+            "LWI-C040",
+            "LWI-C041",
+            "LWI-C042",
+            "LWI-C044",
+            "LWI-C045",
+            "LWI-C046"
+          ],
+          "cueIds": [
+            "LWI-M040"
+          ]
         },
         {
           "id": "LWI-E04-S04",
           "title": "04 · What We Cannot Fix",
-          "source": "episode-04.html#scene-4"
+          "source": "episode-04.html#scene-4",
+          "characterIds": [
+            "LWI-C040",
+            "LWI-C041",
+            "LWI-C042",
+            "LWI-C044",
+            "LWI-C045",
+            "LWI-C046"
+          ],
+          "cueIds": [
+            "LWI-M041"
+          ]
         },
         {
           "id": "LWI-E04-S05",
           "title": "05 · A Mother's World",
-          "source": "episode-04.html#scene-5"
+          "source": "episode-04.html#scene-5",
+          "characterIds": [
+            "LWI-C043",
+            "LWI-C044",
+            "LWI-C045",
+            "LWI-C046"
+          ],
+          "cueIds": [
+            "LWI-M042",
+            "LWI-M046"
+          ]
         },
         {
           "id": "LWI-E04-S06",
           "title": "06 · The Boy Watching",
-          "source": "episode-04.html#scene-6"
+          "source": "episode-04.html#scene-6",
+          "characterIds": [
+            "LWI-C043",
+            "LWI-C047",
+            "LWI-C056"
+          ],
+          "cueIds": [
+            "LWI-M047"
+          ]
         },
         {
           "id": "LWI-E04-S07",
           "title": "07 · Becoming a Father",
-          "source": "episode-04.html#scene-7"
+          "source": "episode-04.html#scene-7",
+          "characterIds": [
+            "LWI-C048",
+            "LWI-C049",
+            "LWI-C050",
+            "LWI-C051",
+            "LWI-C052",
+            "LWI-C056"
+          ],
+          "cueIds": [
+            "LWI-M045"
+          ]
         },
         {
           "id": "LWI-E04-S08",
           "title": "08 · The Classroom",
-          "source": "episode-04.html#scene-8"
+          "source": "episode-04.html#scene-8",
+          "characterIds": [
+            "LWI-C053",
+            "LWI-C054",
+            "LWI-C055"
+          ],
+          "cueIds": [
+            "LWI-M044",
+            "LWI-M048"
+          ]
         }
       ]
     },
@@ -1628,42 +2283,96 @@
         {
           "id": "LWI-E05-S01",
           "title": "01 · Ordinary Promise",
-          "source": "episode-05.html#scene-1"
+          "source": "episode-05.html#scene-1",
+          "characterIds": [
+            "LWI-C057"
+          ],
+          "cueIds": []
         },
         {
           "id": "LWI-E05-S02",
           "title": "02 · Something Different",
-          "source": "episode-05.html#scene-2"
+          "source": "episode-05.html#scene-2",
+          "characterIds": [
+            "LWI-C058"
+          ],
+          "cueIds": []
         },
         {
           "id": "LWI-E05-S03",
           "title": "03 · Trying to Help",
-          "source": "episode-05.html#scene-3"
+          "source": "episode-05.html#scene-3",
+          "characterIds": [
+            "LWI-C058",
+            "LWI-C060",
+            "LWI-C061",
+            "LWI-C062"
+          ],
+          "cueIds": [
+            "LWI-M050",
+            "LWI-M054"
+          ]
         },
         {
           "id": "LWI-E05-S04",
           "title": "04 · The Daughter's Life",
-          "source": "episode-05.html#scene-4"
+          "source": "episode-05.html#scene-4",
+          "characterIds": [
+            "LWI-C059",
+            "LWI-C065"
+          ],
+          "cueIds": [
+            "LWI-M051",
+            "LWI-M058"
+          ]
         },
         {
           "id": "LWI-E05-S05",
           "title": "05 · Leaving the Classroom",
-          "source": "episode-05.html#scene-5"
+          "source": "episode-05.html#scene-5",
+          "characterIds": [
+            "LWI-C066"
+          ],
+          "cueIds": [
+            "LWI-M055"
+          ]
         },
         {
           "id": "LWI-E05-S06",
           "title": "06 · The Work Nobody Sees",
-          "source": "episode-05.html#scene-6"
+          "source": "episode-05.html#scene-6",
+          "characterIds": [
+            "LWI-C060",
+            "LWI-C064"
+          ],
+          "cueIds": [
+            "LWI-M053",
+            "LWI-M056"
+          ]
         },
         {
           "id": "LWI-E05-S07",
           "title": "07 · Back to the Room",
-          "source": "episode-05.html#scene-7"
+          "source": "episode-05.html#scene-7",
+          "characterIds": [
+            "LWI-C062",
+            "LWI-C063"
+          ],
+          "cueIds": [
+            "LWI-M052",
+            "LWI-M057"
+          ]
         },
         {
           "id": "LWI-E05-S08",
           "title": "08 · The Unwritten Future",
-          "source": "episode-05.html#scene-8"
+          "source": "episode-05.html#scene-8",
+          "characterIds": [],
+          "cueIds": [
+            "LWI-M049",
+            "LWI-M059",
+            "LWI-M060"
+          ]
         }
       ]
     },
@@ -1675,37 +2384,97 @@
         {
           "id": "LWI-E06-S01",
           "title": "01 · An Imagined Tomorrow",
-          "source": "episode-06.html#scene-1"
+          "source": "episode-06.html#scene-1",
+          "characterIds": [
+            "LWI-C067",
+            "LWI-C068"
+          ],
+          "cueIds": [
+            "LWI-M069"
+          ]
         },
         {
           "id": "LWI-E06-S02",
           "title": "02 · The Structure of Care",
-          "source": "episode-06.html#scene-2"
+          "source": "episode-06.html#scene-2",
+          "characterIds": [
+            "LWI-C067",
+            "LWI-C069",
+            "LWI-C070",
+            "LWI-C071"
+          ],
+          "cueIds": [
+            "LWI-M062",
+            "LWI-M068"
+          ]
         },
         {
           "id": "LWI-E06-S03",
           "title": "03 · His Own Life",
-          "source": "episode-06.html#scene-3"
+          "source": "episode-06.html#scene-3",
+          "characterIds": [
+            "LWI-C067",
+            "LWI-C072"
+          ],
+          "cueIds": [
+            "LWI-M067"
+          ]
         },
         {
           "id": "LWI-E06-S04",
           "title": "04 · The Conversation They Needed",
-          "source": "episode-06.html#scene-4"
+          "source": "episode-06.html#scene-4",
+          "characterIds": [
+            "LWI-C067"
+          ],
+          "cueIds": [
+            "LWI-M064"
+          ]
         },
         {
           "id": "LWI-E06-S05",
           "title": "05 · The Legacy in Practice",
-          "source": "episode-06.html#scene-5"
+          "source": "episode-06.html#scene-5",
+          "characterIds": [
+            "LWI-C067",
+            "LWI-C071",
+            "LWI-C072"
+          ],
+          "cueIds": [
+            "LWI-M063"
+          ]
         },
         {
           "id": "LWI-E06-S06",
           "title": "06 · The Birth",
-          "source": "episode-06.html#scene-6"
+          "source": "episode-06.html#scene-6",
+          "characterIds": [
+            "LWI-C067",
+            "LWI-C073",
+            "LWI-C074",
+            "LWI-C075",
+            "LWI-C076"
+          ],
+          "cueIds": [
+            "LWI-M061",
+            "LWI-M065",
+            "LWI-M070"
+          ]
         },
         {
           "id": "LWI-E06-S07",
           "title": "07 · The Blessing",
-          "source": "episode-06.html#scene-7"
+          "source": "episode-06.html#scene-7",
+          "characterIds": [
+            "LWI-C067",
+            "LWI-C073",
+            "LWI-C076"
+          ],
+          "cueIds": [
+            "LWI-M066",
+            "LWI-M071",
+            "LWI-M072"
+          ]
         }
       ]
     }
@@ -1719,12 +2488,922 @@
         "characters": "names unchanged; author review pending",
         "other": "no creative changes"
       }
+    },
+    {
+      "date": "2026-12-06",
+      "change": "Import existing scene assignments, 72 soundtrack cues, reverse indexes and proposed age-portrayal groups; preserve narrative and names.",
+      "areas": {
+        "master-story": "reviewed scope; no narrative change required",
+        "novel": "reviewed scope; no narrative change required",
+        "screenplays": "reviewed scope; no narrative change required",
+        "episodes": "registry enriched; published creative content unchanged",
+        "characters": "registry enriched; published creative content unchanged",
+        "relationships": "reviewed scope; no narrative change required",
+        "timeline": "reviewed scope; no narrative change required",
+        "bible": "reviewed scope; no narrative change required",
+        "continuity": "reviewed scope; no narrative change required",
+        "visual-story": "reviewed scope; no narrative change required",
+        "soundtrack": "registry enriched; published creative content unchanged",
+        "pitch": "reviewed scope; no narrative change required",
+        "brief": "reviewed scope; no narrative change required"
+      }
     }
   ],
   "conflicts": [
     {
       "area": "visual-story",
       "description": "Alternative Bennett-family treatment in story-experience/story-data.js; do not merge without approval."
+    }
+  ],
+  "soundtrack": {
+    "status": "Provisional creative references, not licensed or playback-verified; shared theme placeholder is not original cue audio",
+    "theme": {
+      "id": "LWI-M000",
+      "title": "The House We Carry",
+      "status": "temporary reference only"
+    },
+    "cues": [
+      {
+        "id": "LWI-M001",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S04",
+        "title": "The Wednesday Visit",
+        "direction": "Instrumental · intimate piano and strings",
+        "reference": "Max Richter — On the Nature of Daylight (Arrival)",
+        "videoId": "InyT9Gyoz_o",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M002",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S01",
+        "title": "Behind Closed Eyes",
+        "direction": "Wordless voices · inner tension without stigmatizing illness",
+        "reference": "Jóhann Jóhannsson — Flight from the City",
+        "videoId": "AlftMNmDH00",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M003",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S02",
+        "title": "A First Conversation",
+        "direction": "Instrumental · 1930s jazz romance",
+        "reference": "Duke Ellington — Sophisticated Lady",
+        "videoId": "PWvn5meiOsg",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M004",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S03",
+        "title": "The Brown Household",
+        "direction": "Instrumental · Black church and domestic warmth",
+        "reference": "Thomas A. Dorsey — Precious Lord, Take My Hand",
+        "videoId": "uYUwO6_lysw",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M005",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S04",
+        "title": "A Mother’s Hands",
+        "direction": "Wordless vocals · maternal tenderness",
+        "reference": "Odetta — Sometimes I Feel Like a Motherless Child",
+        "videoId": "894v6kNSYu8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M006",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S05",
+        "title": "Before the Children — His Father’s Heritage",
+        "direction": "Instrumental · spacious cedar flute; Indigenous-led composition and consultation",
+        "reference": "R. Carlos Nakai — Song for the Morning Star",
+        "videoId": "TWgMRDElgeo",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M007",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S11",
+        "title": "The Park Bench",
+        "direction": "Instrumental · period jazz ensemble",
+        "reference": "Billie Holiday — What a Little Moonlight Can Do",
+        "videoId": "pHyxmAvYvdY",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M008",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S06",
+        "title": "The Birth",
+        "direction": "Instrumental · percussion and fragile strings",
+        "reference": "Hans Zimmer — The Burning Bush (The Prince of Egypt)",
+        "videoId": "4Fq-kR4do2c",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M009",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S09",
+        "title": "Taken Away",
+        "direction": "Wordless lament · separation",
+        "reference": "Mahalia Jackson — Trouble of the World",
+        "videoId": "-BXigKjIrIc",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M010",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S10",
+        "title": "The Visiting Hour",
+        "direction": "Instrumental · restrained piano",
+        "reference": "Michael Nyman — The Heart Asks Pleasure First (The Piano)",
+        "videoId": "sTVDR1Ru8Oc",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M011",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S10",
+        "title": "A Child’s Question",
+        "direction": "Instrumental · intimate child’s perspective",
+        "reference": "Florence Price — Adoration",
+        "videoId": "LXANAOg-i_g",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M012",
+        "episodeId": "LWI-E01",
+        "sceneId": "LWI-E01-S11",
+        "title": "The Love That Stayed",
+        "direction": "Original lyrical song · maternal love",
+        "reference": "Bill Withers — Grandma’s Hands (modern retrospective reference)",
+        "videoId": "nFjplMx7B0k",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M013",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S02",
+        "title": "The Wagon Road",
+        "direction": "Instrumental · rural journey, fiddle and strings",
+        "reference": "Mark O’Connor — Appalachia Waltz",
+        "videoId": "ajkgNEO_Yeg",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M014",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S02",
+        "title": "The Land Before Us",
+        "direction": "Instrumental · West African kora reference, not a claim of specific ancestry",
+        "reference": "Toumani Diabaté — Kaira",
+        "videoId": "duy85obJhLk",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M015",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S03",
+        "title": "A House Divided",
+        "direction": "Instrumental · restrained chamber strings",
+        "reference": "Florence Price — Andante moderato (String Quartet No. 1)",
+        "videoId": "-eHS2Pmezgk",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M016",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S04",
+        "title": "The Weight of a Name",
+        "direction": "Wordless voices · ancestral motif",
+        "reference": "Hans Zimmer — Solomon (12 Years a Slave)",
+        "videoId": "1iz0hWutS74",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M017",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S05",
+        "title": "Across the Fields",
+        "direction": "Original lyrical spiritual-inspired song",
+        "reference": "Traditional — Sometimes I Feel Like a Motherless Child",
+        "videoId": "894v6kNSYu8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M018",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S06",
+        "title": "What Remains",
+        "direction": "Instrumental · elegy",
+        "reference": "Arvo Pärt — Spiegel im Spiegel",
+        "videoId": "O-Bsy-nJnXo",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M019",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S05",
+        "title": "The Ledger",
+        "direction": "Instrumental · sparse percussion",
+        "reference": "Philip Glass — The Hours",
+        "videoId": "yYuTEcArOr8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M020",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S05",
+        "title": "A Family Torn Apart",
+        "direction": "Wordless lament · family separation",
+        "reference": "Odetta — Sometimes I Feel Like a Motherless Child",
+        "videoId": "894v6kNSYu8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M021",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S06",
+        "title": "The Long Walk",
+        "direction": "Instrumental · reflective acoustic guitar",
+        "reference": "Elizabeth Cotten — Freight Train",
+        "videoId": "oI-LeIoG-XE",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M022",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S07",
+        "title": "A Quiet Resistance",
+        "direction": "Instrumental · blues and acoustic strings",
+        "reference": "Mississippi John Hurt — Make Me a Pallet on Your Floor",
+        "videoId": "HHE_E14vpgE",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M023",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S08",
+        "title": "The Unbroken Line",
+        "direction": "Wordless choir · continuity and resolve",
+        "reference": "Sweet Honey in the Rock — We Are",
+        "videoId": "hWaw-tQ4W7w",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M024",
+        "episodeId": "LWI-E02",
+        "sceneId": "LWI-E02-S09",
+        "title": "Still We Rise",
+        "direction": "Original lyrical song · end credits",
+        "reference": "Nina Simone — I Wish I Knew How It Would Feel to Be Free",
+        "videoId": "inNBpizpZkE",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M025",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S07",
+        "title": "The Last Key",
+        "direction": "Instrumental · clarinet and electric piano",
+        "reference": "Nino Rota — Love Theme from The Godfather",
+        "videoId": "Flb01Ni3p3M",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M026",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S01",
+        "title": "Winston’s Promise",
+        "direction": "Instrumental · period jazz",
+        "reference": "Duke Ellington — Take the A Train",
+        "videoId": "D6mFGy4g_n8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M027",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S03",
+        "title": "A Table for Two",
+        "direction": "Instrumental · romantic jazz",
+        "reference": "Nat King Cole — Unforgettable",
+        "videoId": "UvTnTXKl69Q",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M028",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S06",
+        "title": "The Cost of Silence",
+        "direction": "Instrumental · muted strings",
+        "reference": "Duke Ellington — Solitude",
+        "videoId": "3r4GNv9b4KQ",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M029",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S07",
+        "title": "A Closing Door",
+        "direction": "Instrumental · solo piano",
+        "reference": "Thomas Newman — Road to Perdition",
+        "videoId": "b4pTPRYX8JA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M030",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S05",
+        "title": "Loyalty",
+        "direction": "Wordless vocal refrain · loyalty and divided obligations",
+        "reference": "Mahalia Jackson — His Eye Is on the Sparrow",
+        "videoId": "Sr1OTWIk4eA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M031",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S02",
+        "title": "The Restaurant",
+        "direction": "Instrumental · jazz ensemble",
+        "reference": "Louis Prima — Sing, Sing, Sing",
+        "videoId": "OZuHgfkzwL4",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M032",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S03",
+        "title": "An Evening Together",
+        "direction": "Original lyrical jazz ballad",
+        "reference": "Etta James — At Last",
+        "videoId": "1qju8g7gr_g",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M033",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S04",
+        "title": "The Business of Trust",
+        "direction": "Instrumental · restrained jazz bass",
+        "reference": "Charles Mingus — Goodbye Pork Pie Hat",
+        "videoId": "H2x3jbX0ePk",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M034",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S04",
+        "title": "The Betrayal",
+        "direction": "Instrumental · suspense without glamorizing crime",
+        "reference": "Miles Davis — Générique (Ascenseur pour l’échafaud)",
+        "videoId": "EtQlA0cbEgk",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M035",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S08",
+        "title": "A Place at the Table",
+        "direction": "Instrumental · family motif",
+        "reference": "Ennio Morricone — Cinema Paradiso",
+        "videoId": "Cj7miUnCojQ",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M036",
+        "episodeId": "LWI-E03",
+        "sceneId": "LWI-E03-S09",
+        "title": "What Love Costs",
+        "direction": "Original lyrical soul song · loss and absence",
+        "reference": "Bill Withers — Ain’t No Sunshine",
+        "videoId": "YuKfiH0Scao",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M037",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S02",
+        "title": "Four Separate Rooms",
+        "direction": "Instrumental · vibraphone and guitar",
+        "reference": "Thomas Newman — That Next Place (Meet Joe Black)",
+        "videoId": "dEo6yknsoP0",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M038",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S01",
+        "title": "A Childhood Remembered",
+        "direction": "Instrumental · childhood memory, guitar and piano",
+        "reference": "Bill Withers — Grandma’s Hands",
+        "videoId": "nFjplMx7B0k",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M039",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S02",
+        "title": "Separate Paths",
+        "direction": "Instrumental · late-1980s socially conscious hip-hop influence; period placement provisional",
+        "reference": "Public Enemy — Fight the Power (1989)",
+        "videoId": "mmo3HFa2vjg",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M040",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S03",
+        "title": "The Things We Keep",
+        "direction": "Wordless vocals · memory",
+        "reference": "Enya — May It Be (The Lord of the Rings)",
+        "videoId": "nt3Ggo1CE3g",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M041",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S04",
+        "title": "A Family Apart",
+        "direction": "Instrumental · elegy",
+        "reference": "Samuel Barber — Adagio for Strings (Platoon)",
+        "videoId": "c6zClMZ6vi0",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M042",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S05",
+        "title": "Finding Home",
+        "direction": "Original lyrical soul ballad",
+        "reference": "The Temptations — My Girl",
+        "videoId": "y3KJ7d2qBoA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M043",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S02",
+        "title": "Saturday Morning",
+        "direction": "Instrumental · jazz-rap groove; use only for post-1990 setting",
+        "reference": "A Tribe Called Quest — Can I Kick It? (1990)",
+        "videoId": "O3pyCGnZzYA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M044",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S08",
+        "title": "The Classroom",
+        "direction": "Instrumental · classroom warmth",
+        "reference": "Herbie Hancock — Maiden Voyage",
+        "videoId": "Lm4Xq5NoQIo",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M045",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S07",
+        "title": "The Young Father",
+        "direction": "Original lyrical hip-hop · young father, ambition and responsibility; chronology provisional",
+        "reference": "Nas — The World Is Yours (1994)",
+        "videoId": "e5PnuIRnJW8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M046",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S05",
+        "title": "A Mother’s Memory",
+        "direction": "Wordless vocals · maternal memory",
+        "reference": "Dolly Parton — Coat of Many Colors",
+        "videoId": "KFbYFHaigSk",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M047",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S06",
+        "title": "Growing Apart",
+        "direction": "Original lyrical hip-hop · family pressures and empathy; chronology provisional",
+        "reference": "2Pac — Keep Ya Head Up (1993)",
+        "videoId": "zl4185WCHY8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M048",
+        "episodeId": "LWI-E04",
+        "sceneId": "LWI-E04-S08",
+        "title": "What We Pass Down",
+        "direction": "Original lyrical song · end credits",
+        "reference": "Mavis Staples — You Are Not Alone",
+        "videoId": "KW0kE6mucFY",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M049",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S08",
+        "title": "The Future He Chose",
+        "direction": "Instrumental · soulful early-2000s jazz-rap influence, family connection",
+        "reference": "Common — The Light (2000)",
+        "videoId": "OjHX7jf-znA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M050",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S03",
+        "title": "A Father’s Resolve",
+        "direction": "Instrumental · restrained percussion",
+        "reference": "Bill Conti — Going the Distance (Rocky)",
+        "videoId": "FLI7jJOQS5k",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M051",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S04",
+        "title": "The Daughter’s Voice",
+        "direction": "Instrumental · piano and strings",
+        "reference": "Sara Bareilles — Brave",
+        "videoId": "QUQsqBqxoR4",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M052",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S07",
+        "title": "A Place of His Own",
+        "direction": "Wordless voices · dignity and hope",
+        "reference": "Bobby McFerrin — The 23rd Psalm",
+        "videoId": "Z3CAgaxwqFA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M053",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S06",
+        "title": "Beginning Again",
+        "direction": "Instrumental · rising strings",
+        "reference": "Rachel Portman — Main Titles (The Cider House Rules)",
+        "videoId": "dux7MTnTqFE",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M054",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S03",
+        "title": "The Long Road Home",
+        "direction": "Original lyrical soul song · family connection",
+        "reference": "Bill Withers — Lean on Me",
+        "videoId": "gOZgo8gMIoM",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M055",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S05",
+        "title": "The Empty Desk",
+        "direction": "Instrumental · reflective piano",
+        "reference": "Thomas Newman — Brooks Was Here (The Shawshank Redemption)",
+        "videoId": "UGye00Gjo3k",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M056",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S06",
+        "title": "Seven Years",
+        "direction": "Instrumental · endurance and quiet labor",
+        "reference": "Bruce Springsteen — The Wrestler",
+        "videoId": "6egqJ29RnpI",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M057",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S07",
+        "title": "Inside His World",
+        "direction": "Wordless voices · subjective experience, not a villain motif",
+        "reference": "Jóhann Jóhannsson — A Sparrow Alighted Upon Our Shoulder",
+        "videoId": "zywiAHH6dVU",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M058",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S04",
+        "title": "A Difficult Conversation",
+        "direction": "Instrumental · minimal piano",
+        "reference": "Alexandre Desplat — The Shape of Water",
+        "videoId": "CdkzN0Ym7XY",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M059",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S08",
+        "title": "The First Opportunity",
+        "direction": "Instrumental · hopeful soul-inflected lift",
+        "reference": "Bill Withers — Lovely Day",
+        "videoId": "p6vDIW4Z6TM",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M060",
+        "episodeId": "LWI-E05",
+        "sceneId": "LWI-E05-S08",
+        "title": "Tomorrow Is Still Ours",
+        "direction": "Original lyrical song · end credits",
+        "reference": "Sam Cooke — A Change Is Gonna Come",
+        "videoId": "wEBlaMOmKV4",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M061",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S06",
+        "title": "Newborn Breath",
+        "direction": "Instrumental · piano and harp",
+        "reference": "John Williams — A Window to the Past (Harry Potter and the Prisoner of Azkaban)",
+        "videoId": "osTcYcYmf0o",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M062",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S02",
+        "title": "A Promise Kept",
+        "direction": "Instrumental · returning father motif",
+        "reference": "Alan Silvestri — Forrest Gump Suite",
+        "videoId": "ps_RXJ69iQA",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M063",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S05",
+        "title": "A Different Legacy",
+        "direction": "Wordless choir · ancestral continuity",
+        "reference": "Ladysmith Black Mambazo — Homeless (with Paul Simon)",
+        "videoId": "gfZxnVQHdgI",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M064",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S04",
+        "title": "The Conversation",
+        "direction": "Instrumental · intimate piano",
+        "reference": "Michael Giacchino — Married Life (Up)",
+        "videoId": "c2T86LpyyUc",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M065",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S06",
+        "title": "Welcome to the World",
+        "direction": "Original lyrical lullaby · welcoming a child",
+        "reference": "Alison Krauss — Baby Mine",
+        "videoId": "1luNZ_1J0-I",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M066",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S07",
+        "title": "The Blessing",
+        "direction": "Wordless voices · blessing and gratitude",
+        "reference": "Mahalia Jackson — How I Got Over",
+        "videoId": "v_v7Myv0K8M",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M067",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S03",
+        "title": "A Life of His Own",
+        "direction": "Instrumental · son’s agency and peace",
+        "reference": "Bill Withers — Lovely Day",
+        "videoId": "p6vDIW4Z6TM",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M068",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S02",
+        "title": "The Trust",
+        "direction": "Instrumental · steady strings",
+        "reference": "Thomas Newman — The Green Mile",
+        "videoId": "gSXdiuOj3b8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M069",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S01",
+        "title": "A New Generation",
+        "direction": "Instrumental · warm acoustic soul",
+        "reference": "Grover Washington Jr. featuring Bill Withers — Just the Two of Us",
+        "videoId": "MUOklA5LFz0",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M070",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S06",
+        "title": "The First Cry",
+        "direction": "Instrumental · delicate harp and strings",
+        "reference": "James Horner — The Portrait (Titanic)",
+        "videoId": "OKjmmgyCHF8",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M071",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S07",
+        "title": "The Beautiful Brown Baby",
+        "direction": "Wordless choir · family welcome",
+        "reference": "Stevie Wonder — You Are the Sunshine of My Life",
+        "videoId": "R980e4Njjvs",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      },
+      {
+        "id": "LWI-M072",
+        "episodeId": "LWI-E06",
+        "sceneId": "LWI-E06-S07",
+        "title": "The Lives We Inherit",
+        "direction": "Original lyrical or wordless finale · end credits",
+        "reference": "Louis Armstrong — What a Wonderful World",
+        "videoId": "rBrd_3VMC3c",
+        "verification": "pending",
+        "audioStatus": "shared placeholder"
+      }
+    ]
+  },
+  "identityReview": {
+    "status": "proposed groupings; author approval required before merge or rename",
+    "groups": [
+      {
+        "id": "LWI-I001",
+        "characterIds": [
+          "LWI-C001",
+          "LWI-C052",
+          "LWI-C057",
+          "LWI-C058"
+        ]
+      },
+      {
+        "id": "LWI-I002",
+        "characterIds": [
+          "LWI-C002",
+          "LWI-C004"
+        ]
+      },
+      {
+        "id": "LWI-I003",
+        "characterIds": [
+          "LWI-C003",
+          "LWI-C027"
+        ]
+      },
+      {
+        "id": "LWI-I004",
+        "characterIds": [
+          "LWI-C030",
+          "LWI-C047",
+          "LWI-C048",
+          "LWI-C067"
+        ]
+      },
+      {
+        "id": "LWI-I005",
+        "characterIds": [
+          "LWI-C039",
+          "LWI-C043"
+        ]
+      },
+      {
+        "id": "LWI-I006",
+        "characterIds": [
+          "LWI-C040",
+          "LWI-C044"
+        ]
+      },
+      {
+        "id": "LWI-I007",
+        "characterIds": [
+          "LWI-C041",
+          "LWI-C045"
+        ]
+      },
+      {
+        "id": "LWI-I008",
+        "characterIds": [
+          "LWI-C042",
+          "LWI-C046"
+        ]
+      },
+      {
+        "id": "LWI-I009",
+        "characterIds": [
+          "LWI-C051",
+          "LWI-C059"
+        ]
+      },
+      {
+        "id": "LWI-I010",
+        "characterIds": [
+          "LWI-C053",
+          "LWI-C066"
+        ]
+      }
+    ]
+  },
+  "reviewIssues": [
+    {
+      "character": "LWI-C014",
+      "source": "Not yet assigned"
+    },
+    {
+      "character": "LWI-C059",
+      "source": "Episode 6 birth sequence"
     }
   ]
 }
