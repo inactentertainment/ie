@@ -713,7 +713,7 @@ const stBg=new Audio(stDemoSrc);stBg.loop=true;stBg.preload='metadata';stBg.volu
 let stBgEnabled=true,stBgPosition=0;try{stBgEnabled=sessionStorage.getItem('lwi-bg-enabled')!=='0';stBgPosition=Number(sessionStorage.getItem('lwi-bg-position'))||0}catch(e){}
 let stBgStarting=false;
 function stSaveBg(){try{sessionStorage.setItem('lwi-bg-enabled',stBgEnabled?'1':'0');sessionStorage.setItem('lwi-bg-position',String((!player.paused?player.currentTime:stBg.currentTime)||0))}catch(e){}}
-function stStartBg(){if(window.LWIReaderActive||!stBgEnabled||!player.paused||stBgStarting||!stBg.paused)return;stBgStarting=true;stBg.play().catch(()=>{}).finally(()=>{stBgStarting=false;if(window.LWIReaderActive||!stBgEnabled||!player.paused)stBg.pause();stSync()})}
+function stStartBg(){if(!stBgEnabled||!player.paused||stBgStarting||!stBg.paused)return;stBgStarting=true;stBg.play().catch(()=>{}).finally(()=>{stBgStarting=false;if(!stBgEnabled||!player.paused)stBg.pause();stSync()})}
 function stToggleBg(){stBgEnabled=stBg.paused&&player.paused;if(!stBgEnabled){stStop();stBg.pause();try{stBg.currentTime=0}catch(e){}}if(stBgEnabled){if(stBg.ended)stBg.currentTime=0;stStartBg()}else stBg.pause();stSaveBg();stSync()}
 stBg.addEventListener('loadedmetadata',()=>{if(stBgPosition>0&&stBgPosition<stBg.duration)stBg.currentTime=stBgPosition},{once:true});
 stBg.addEventListener('ended',()=>{if(stBgEnabled)stStartBg();stSync()});stBg.addEventListener('play',()=>stSync());stBg.addEventListener('pause',()=>stSync());
@@ -865,4 +865,4 @@ document.getElementById('copySectionLink').addEventListener('click',async()=>{
 });
 if(location.hash&&sectionFromHash()!=='home')render(sectionFromHash());
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const wasOpen=!menu.hidden;setSoundtrackOpen(false);menu.hidden=true;menuBtn.setAttribute('aria-expanded','false');const pkg=document.getElementById('packageToggle');if(pkg&&pkg.getAttribute('aria-expanded')==='true'){pkg.setAttribute('aria-expanded','false');pkg.focus();}else if(wasOpen){menuBtn.focus();}}});
-window.addEventListener('lwi-narration',e=>{window.LWIReaderActive=!!e.detail.active;if(window.LWIReaderActive){stStop();stBg.pause();document.querySelectorAll('#soundtrackPanel iframe').forEach(x=>x.remove());}else stStartBg();});</script><script defer src="/productions/screenplays/the-lives-we-inherit/assets/read-aloud.js?v=1"></script></body></html>
+</script><script defer src="/productions/screenplays/the-lives-we-inherit/assets/read-aloud.js?v=2"></script></body></html>
