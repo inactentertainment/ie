@@ -1,0 +1,72 @@
+{
+  "change": "",
+  "approval": "",
+  "recordIds": [],
+  "areas": {
+    "master-story": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "novel": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "screenplays": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "episodes": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "characters": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "relationships": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "timeline": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "bible": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "continuity": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "visual-story": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "soundtrack": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "pitch": {
+      "status": "",
+      "reason": "",
+      "files": []
+    },
+    "brief": {
+      "status": "",
+      "reason": "",
+      "files": []
+    }
+  }
+}
