@@ -1,0 +1,42 @@
+name: LWI production continuity
+on:
+  push:
+    paths:
+      - 'productions/screenplays/the-lives-we-inherit/**'
+      - '.github/workflows/lwi-production-continuity.yml'
+  pull_request:
+    paths:
+      - 'productions/screenplays/the-lives-we-inherit/**'
+      - '.github/workflows/lwi-production-continuity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  continuity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate registry and check permanent IDs
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
+        run: |
+          set -eu
+          script='productions/screenplays/the-lives-we-inherit/production-data/validate.py'
+          if [ -n "$BASE" ] && git cat-file -e "$BASE:productions/screenplays/the-lives-we-inherit/production-data/master.json" 2>/dev/null; then
+            python "$script" --base "$BASE"
+          else
+            python "$script"
+          fi
+          python "$script" --impact LWI-C003
+      - name: Validate revision records changed in this build
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
+        run: |
+          set -eu
+          if [ -n "$BASE" ] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            git diff --name-only --diff-filter=AM "$BASE" HEAD -- 'productions/screenplays/the-lives-we-inherit/production-data/revisions/' | while IFS= read -r f; do
+              case "$f" in *.json) python 'productions/screenplays/the-lives-we-inherit/production-data/validate.py' --revision "$f";; esac
+            done
+          fi
