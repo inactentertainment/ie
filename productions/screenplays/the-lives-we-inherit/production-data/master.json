@@ -1,0 +1,1448 @@
+{
+  "schemaVersion": 1,
+  "project": "The Lives We Inherit",
+  "status": "initial source inventory; canon reconciliation pending; not yet wired to rendering",
+  "source": "characters-color.html",
+  "characters": [
+    {
+      "id": "LWI-C001",
+      "name": "Adult Son",
+      "performer": "Kelvin Harrison Jr.",
+      "portrait": "character-portraits/Anguished%20Portrait%20in%20Moody%20Shadows.webp?v=81c92c96",
+      "fields": {
+        "Family relationship": "Creator's son",
+        "Age and era": "Contemporary • twenties",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A young man seeking stability, dignity and understanding while experiencing psychological distress.",
+        "Personality and motivation": "Guarded, sensitive and perceptive; wants autonomy and relief. His speech may become fragmented during distress, but his personality extends beyond illness.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1, 5, 6 (working plan)",
+        "Scene placement": "1:1, 1:10",
+        "Proposed Performer — Dream Cast": "Kelvin Harrison Jr.; Actor known for Waves, Luce and Chevalier."
+      }
+    },
+    {
+      "id": "LWI-C002",
+      "name": "Audrey / Aubrey",
+      "performer": "Troian Bellisario",
+      "portrait": "character-portraits/audrey.webp",
+      "fields": {
+        "Family relationship": "Creator's grandmother",
+        "Age and era": "Young adulthood • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Very fair complexion and dark hair; a woman whose early separation shapes her longing for a permanent home.",
+        "Personality and motivation": "Observant, witty and resilient; wants belonging without surrendering independence.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1–4 (working plan)",
+        "Scene placement": "1:2, 1:11",
+        "Proposed Performer — Dream Cast": "Troian Bellisario; Actor known for Pretty Little Liars."
+      }
+    },
+    {
+      "id": "LWI-C003",
+      "name": "Winston",
+      "performer": "Boris Kodjoe",
+      "portrait": "character-portraits/winston.webp",
+      "fields": {
+        "Family relationship": "Creator's grandfather",
+        "Age and era": "Young adulthood • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Brown to lighter-brown complexion, dark hair, confident bearing; ambitious future restaurant owner.",
+        "Personality and motivation": "Resourceful and humorous; seeks independence, later faces the cost of family loyalty.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1–4 (working plan)",
+        "Scene placement": "1:2, 1:11",
+        "Proposed Performer — Dream Cast": "Boris Kodjoe; Actor known for Soul Food and Station 19."
+      }
+    },
+    {
+      "id": "LWI-C004",
+      "name": "Young Audrey",
+      "performer": "Vivien Lyra Blair",
+      "portrait": "character-portraits/young-audrey.webp",
+      "fields": {
+        "Family relationship": "Creator's grandmother as a child",
+        "Age and era": "Childhood • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Very fair skin, dark hair; raised in the Brown household alongside Robert.",
+        "Personality and motivation": "Curious, affectionate and direct; wants answers about belonging.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:3–4, 1:9–10",
+        "Proposed Performer — Dream Cast": "Vivien Lyra Blair; Provisional age-specific screen reference; confirm age and availability at casting."
+      }
+    },
+    {
+      "id": "LWI-C005",
+      "name": "Robert",
+      "performer": "Taylor Zakhar Perez",
+      "portrait": "character-portraits/robert.webp",
+      "fields": {
+        "Family relationship": "Creator's grandmother's brother; great-uncle",
+        "Age and era": "Childhood and adulthood • dates pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Very fair complexion and dark hair; requires a separate child performer in the pilot.",
+        "Personality and motivation": "Playful as a child; adult motivations and choices develop in the later family storyline.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1–3 (working plan)",
+        "Scene placement": "1:3, 1:7, 1:9",
+        "Proposed Performer — Dream Cast": "Taylor Zakhar Perez; Actor known for Red, White &amp; Royal Blue; proposed adult visual reference."
+      }
+    },
+    {
+      "id": "LWI-C006",
+      "name": "Biological Mother",
+      "performer": "Jessica Chastain",
+      "portrait": "character-portraits/biological-mother.webp",
+      "fields": {
+        "Family relationship": "Creator's great-grandmother",
+        "Age and era": "Early adulthood • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Fair-skinned, blonde-haired mother separated from Audrey and Robert; continues visiting.",
+        "Personality and motivation": "Tender and conflicted; seeks closeness with her children amid difficult circumstances.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:4–10",
+        "Proposed Performer — Dream Cast": "Jessica Chastain; Academy Award-winning actor known for The Eyes of Tammy Faye."
+      }
+    },
+    {
+      "id": "LWI-C007",
+      "name": "Biological Father",
+      "performer": "Martin Sensmeier",
+      "portrait": "character-portraits/biological-father.webp",
+      "fields": {
+        "Family relationship": "Creator's great-grandfather",
+        "Age and era": "Early adulthood • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Native American and white ancestry per family account; dark features, possible tied-back hair, exact appearance unverified.",
+        "Personality and motivation": "Affectionate in the proposed early domestic scenes; reasons for disappearance remain unresolved.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:5, 1:7 (absence)",
+        "Proposed Performer — Dream Cast": "Martin Sensmeier; Actor known for The Magnificent Seven and 1883."
+      }
+    },
+    {
+      "id": "LWI-C008",
+      "name": "Reverend Brown",
+      "performer": "Denzel Washington",
+      "portrait": "character-portraits/reverend-brown.webp",
+      "fields": {
+        "Family relationship": "Grandmother's guardian and father figure",
+        "Age and era": "Mature adult • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Minister and guardian who provides a stable home for Audrey and Robert.",
+        "Personality and motivation": "Principled, composed and gently humorous; seeks to care for the children.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:3, 1:9",
+        "Proposed Performer — Dream Cast": "Denzel Washington; Academy Award-winning actor known for Fences and Malcolm X."
+      }
+    },
+    {
+      "id": "LWI-C009",
+      "name": "Mrs. Brown",
+      "performer": "Angela Bassett",
+      "portrait": "character-portraits/mrs-brown.webp",
+      "fields": {
+        "Family relationship": "Grandmother's guardian and mother figure",
+        "Age and era": "Mature adult • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A nurturing, disciplined presence in the Brown household.",
+        "Personality and motivation": "Warm, decisive and practical; balances affection with responsibility.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:3–4, 1:9–10",
+        "Proposed Performer — Dream Cast": "Angela Bassett; Acclaimed actor known for What's Love Got to Do with It and Black Panther."
+      }
+    },
+    {
+      "id": "LWI-C010",
+      "name": "Mother's New Partner",
+      "performer": "Daniel Brühl",
+      "portrait": "character-portraits/new-partner.webp",
+      "fields": {
+        "Family relationship": "Great-grandmother's later partner; no confirmed blood relationship",
+        "Age and era": "Adult • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "German man in the family account; restrained period clothing rather than Western styling.",
+        "Personality and motivation": "Prioritizes his proposed household arrangement; his demand creates a painful separation.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:6, 1:8",
+        "Proposed Performer — Dream Cast": "Daniel Brühl; Actor known for Rush and Good Bye, Lenin!"
+      }
+    },
+    {
+      "id": "LWI-C011",
+      "name": "Care Facility Staff Member",
+      "performer": "Uzo Aduba",
+      "portrait": "character-portraits/care-facility-staff.webp",
+      "fields": {
+        "Family relationship": "No family relationship",
+        "Age and era": "Contemporary • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A calm professional who respects the son's autonomy.",
+        "Personality and motivation": "Patient and understated; offers support without forcing conversation.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:1, 1:10",
+        "Proposed Performer — Dream Cast": "Uzo Aduba; Orange Is the New Black; In Treatment"
+      }
+    },
+    {
+      "id": "LWI-C012",
+      "name": "Birth Attendant",
+      "performer": "Adjoa Andoh",
+      "portrait": "character-portraits/birth-attendant.webp",
+      "fields": {
+        "Family relationship": "No established family relationship",
+        "Age and era": "Historical • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Attends the biological mother during childbirth.",
+        "Personality and motivation": "Focused and reassuring; physical action drives the scene.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "1 (working plan)",
+        "Scene placement": "1:6",
+        "Proposed Performer — Dream Cast": "Adjoa Andoh; Bridgerton; Doctor Who"
+      }
+    },
+    {
+      "id": "LWI-C013",
+      "name": "Raymond / Rufus",
+      "performer": "Harry Lennix",
+      "portrait": "character-portraits/raymond.webp",
+      "fields": {
+        "Family relationship": "Ancestor; exact generational link pending",
+        "Age and era": "Historical • mature adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Tall, light-complexioned landowner with a distinctive mustache, based on the creator's description.",
+        "Personality and motivation": "Protective and industrious; balances independence, family obligations and social constraints.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:2–4",
+        "Proposed Performer — Dream Cast": "Harry Lennix; Actor known for The Five Heartbeats and The Blacklist; provisional casting."
+      }
+    },
+    {
+      "id": "LWI-C014",
+      "name": "Rufus's Son",
+      "performer": "Wentworth Miller",
+      "portrait": "character-portraits/rufus-son.webp",
+      "fields": {
+        "Family relationship": "Descendant in Rufus's family line; exact relation pending",
+        "Age and era": "Historical • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Fair-complexioned proposed character concept; exact identity and appearance pending.",
+        "Personality and motivation": "Potential inheritor of family responsibilities; specific arc not yet written.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "Proposed (working plan)",
+        "Scene placement": "Not yet assigned",
+        "Proposed Performer — Dream Cast": "Wentworth Miller; Actor known for Prison Break and The Human Stain."
+      }
+    },
+    {
+      "id": "LWI-C015",
+      "name": "Young Farm Relative",
+      "performer": "Jay Reeves",
+      "portrait": "character-portraits/farm-relative.webp",
+      "fields": {
+        "Family relationship": "Relative within Raymond's household; exact relationship pending",
+        "Age and era": "Historical • young adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Younger family member who helps with the land and questions its demands.",
+        "Personality and motivation": "Curious, ambitious and sometimes impatient; seeks a future of his own.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:2–4",
+        "Proposed Performer — Dream Cast": "Jay Reeves; Actor known for Safety and All American."
+      }
+    },
+    {
+      "id": "LWI-C016",
+      "name": "Farm Household Elder",
+      "performer": "CCH Pounder",
+      "portrait": "character-portraits/household-elder.webp",
+      "fields": {
+        "Family relationship": "Relationship to creator unverified",
+        "Age and era": "Historical • mature adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A practical voice in Raymond's household.",
+        "Personality and motivation": "Warm, direct and attentive to competing needs.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:3",
+        "Proposed Performer — Dream Cast": "CCH Pounder; Provisional dramatic casting reference."
+      }
+    },
+    {
+      "id": "LWI-C017",
+      "name": "Young Adult of the Household",
+      "performer": "Ashton Sanders",
+      "portrait": "character-portraits/young-adult-household.webp",
+      "fields": {
+        "Family relationship": "Relative; exact connection pending",
+        "Age and era": "Historical • young adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A younger household member exploring work beyond the farm.",
+        "Personality and motivation": "Independent-minded and respectful, but frustrated by obligations.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:3",
+        "Proposed Performer — Dream Cast": "Ashton Sanders; Actor known for Moonlight and Native Son."
+      }
+    },
+    {
+      "id": "LWI-C018",
+      "name": "Boundary Visitor",
+      "performer": "Matthew McConaughey",
+      "portrait": "character-portraits/boundary-visitor.webp",
+      "fields": {
+        "Family relationship": "No confirmed family relationship",
+        "Age and era": "Historical • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "An outsider whose visit exposes the limits of landownership.",
+        "Personality and motivation": "Controlled and challenging; creates tension without a fabricated biographical claim.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:4",
+        "Proposed Performer — Dream Cast": "Matthew McConaughey; Dallas Buyers Club; Interstellar"
+      }
+    },
+    {
+      "id": "LWI-C019",
+      "name": "1824 Slaveholder",
+      "performer": "Josh Brolin",
+      "portrait": "character-portraits/slaveholder.webp",
+      "fields": {
+        "Family relationship": "Historical character; genealogical connection unresolved",
+        "Age and era": "1824 • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Financially distressed white enslaver; his decisions threaten the lives of enslaved people.",
+        "Personality and motivation": "Concerned with his finances and standing; complexity does not excuse his actions.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:5",
+        "Proposed Performer — Dream Cast": "Josh Brolin; Actor known for No Country for Old Men and Milk."
+      }
+    },
+    {
+      "id": "LWI-C020",
+      "name": "Creditor",
+      "performer": "David Strathairn",
+      "portrait": "character-portraits/creditor.webp",
+      "fields": {
+        "Family relationship": "No confirmed family relationship",
+        "Age and era": "1824 • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A man pressing the enslaver for repayment.",
+        "Personality and motivation": "Direct and businesslike; intensifies the economic crisis.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:5",
+        "Proposed Performer — Dream Cast": "David Strathairn; Provisional period-drama casting reference."
+      }
+    },
+    {
+      "id": "LWI-C021",
+      "name": "Enslaved Mother",
+      "performer": "Viola Davis",
+      "portrait": "character-portraits/enslaved-mother.webp",
+      "fields": {
+        "Family relationship": "Historical thread; ancestry not yet verified",
+        "Age and era": "1824 • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A mother with an independent life and family threatened by enslavement.",
+        "Personality and motivation": "Resourceful and affectionate; seeks to protect her child without losing her own agency.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:5",
+        "Proposed Performer — Dream Cast": "Viola Davis; EGOT-winning actor known for Fences and The Woman King."
+      }
+    },
+    {
+      "id": "LWI-C022",
+      "name": "Enslaved Father",
+      "performer": "Forest Whitaker",
+      "portrait": "character-portraits/enslaved-father.webp",
+      "fields": {
+        "Family relationship": "Historical thread; ancestry not yet verified",
+        "Age and era": "1824 • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A father whose family and autonomy are threatened by the enslaver's financial crisis.",
+        "Personality and motivation": "Patient, observant and protective; expresses love through ordinary care.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:5",
+        "Proposed Performer — Dream Cast": "Forest Whitaker; Academy Award-winning actor known for The Last King of Scotland."
+      }
+    },
+    {
+      "id": "LWI-C023",
+      "name": "Enslaved Child",
+      "performer": "Juliano Valdi",
+      "portrait": "character-portraits/enslaved-child.webp",
+      "fields": {
+        "Family relationship": "Historical thread; ancestry not yet verified",
+        "Age and era": "1824 • child",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A child with interests and relationships beyond the surrounding threat.",
+        "Personality and motivation": "Curious and proud of learning; deserves an independent dramatic identity.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:5",
+        "Proposed Performer — Dream Cast": "Juliano Valdi; Provisional youth reference; avoid duplicate casting with Young Protagonist unless intentional."
+      }
+    },
+    {
+      "id": "LWI-C024",
+      "name": "Neighbor / Community Witness",
+      "performer": "Trevante Rhodes",
+      "portrait": "character-portraits/community-witness.webp",
+      "fields": {
+        "Family relationship": "Historical thread; relationship unresolved",
+        "Age and era": "1824 • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Community member who warns the enslaved family of possible separation.",
+        "Personality and motivation": "Alert and compassionate; must weigh the risks of sharing information.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:5",
+        "Proposed Performer — Dream Cast": "Trevante Rhodes; Actor known for Moonlight and Bird Box."
+      }
+    },
+    {
+      "id": "LWI-C025",
+      "name": "Later-Generation Woman",
+      "performer": "Gugu Mbatha-Raw",
+      "portrait": "character-portraits/later-generation-woman.webp",
+      "fields": {
+        "Family relationship": "Historical family connection unresolved",
+        "Age and era": "Later generation • adult",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Repairs a household object with a younger person.",
+        "Personality and motivation": "Practical and humorous; conveys continuity through action.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:6",
+        "Proposed Performer — Dream Cast": "Gugu Mbatha-Raw; Belle; Beyond the Lights"
+      }
+    },
+    {
+      "id": "LWI-C026",
+      "name": "Later-Generation Young Person",
+      "performer": "Karis Musongole",
+      "portrait": "character-portraits/later-generation-young-person.webp",
+      "fields": {
+        "Family relationship": "Historical family connection unresolved",
+        "Age and era": "Later generation • young person",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Helps repair an object in a later historical household.",
+        "Personality and motivation": "Curious and playful; participates in a visual echo, not a proven genealogical connection.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:6",
+        "Proposed Performer — Dream Cast": "Karis Musongole; Provisional youth reference; review age and avoid duplicate casting."
+      }
+    },
+    {
+      "id": "LWI-C027",
+      "name": "Young Winston",
+      "performer": "Michael B. Jordan",
+      "portrait": "character-portraits/young-winston.webp",
+      "fields": {
+        "Family relationship": "Creator's grandfather at a younger age",
+        "Age and era": "Youth • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A young entrepreneur learning how to turn opportunity into independence.",
+        "Personality and motivation": "Determined, humorous and adaptable; learns from setbacks.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:7",
+        "Proposed Performer — Dream Cast": "Michael B. Jordan; Actor known for Creed, Fruitvale Station and Sinners; age fit remains to be reviewed."
+      }
+    },
+    {
+      "id": "LWI-C028",
+      "name": "Winston's Friend",
+      "performer": "Jay Reeves",
+      "portrait": "character-portraits/winston-friend.webp",
+      "fields": {
+        "Family relationship": "No established blood relationship",
+        "Age and era": "Youth • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "A friend who witnesses Winston's early enterprise.",
+        "Personality and motivation": "Playful skeptic; provides humor and a contrasting outlook.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2 (working plan)",
+        "Scene placement": "2:7",
+        "Proposed Performer — Dream Cast": "Jay Reeves; Provisional performer; review overlap with Young Farm Relative."
+      }
+    },
+    {
+      "id": "LWI-C029",
+      "name": "Geraldine",
+      "performer": "Tessa Thompson",
+      "portrait": "character-portraits/geraldine.webp",
+      "fields": {
+        "Family relationship": "Grandfather's sister; creator's great-aunt",
+        "Age and era": "Young adulthood • date pending",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Winston's sister and eventual wife of Robert in the family account.",
+        "Personality and motivation": "Warm and perceptive; her relationship with Robert becomes consequential.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2–3 (working plan)",
+        "Scene placement": "2:8",
+        "Proposed Performer — Dream Cast": "Tessa Thompson; Actor known for Creed and Passing."
+      }
+    },
+    {
+      "id": "LWI-C030",
+      "name": "Present-Day Father",
+      "performer": "Rick Fox",
+      "portrait": "character-portraits/father.webp",
+      "fields": {
+        "Family relationship": "Dramatized creator",
+        "Age and era": "Contemporary • fifties",
+        "Birth year": "Not confirmed",
+        "Physical appearance and background": "Tall former basketball player, educator and entrepreneur; central protagonist.",
+        "Personality and motivation": "Persistent, protective and reflective; seeks to build security and leave an enduring legacy.",
+        "Character arc": "Developing in the current screenplay drafts; see motivation and scene placement.",
+        "Episode appearances": "2, 4–6 (working plan)",
+        "Scene placement": "2:9",
+        "Proposed Performer — Dream Cast": "Rick Fox; Former NBA player and actor known for He Got Game and Oz; Idris Elba is a dramatic alternative."
+      }
+    },
+    {
+      "id": "LWI-C031",
+      "name": "Restaurant Cook",
+      "performer": "Winston Duke",
+      "portrait": "character-portraits/restaurant-cook.webp",
+      "fields": {
+        "Family relationship": "No established family relation",
+        "Age and era": "Historical adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Experienced kitchen worker whose steady presence helps establish the restaurant as a living community.",
+        "Personality and motivation": "Proud of his craft; wants a dependable livelihood. His easy humor contrasts with later uncertainty.",
+        "Character arc": "From busy service to the final closing tasks.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:2, 7 (proposed)",
+        "Proposed Performer — Dream Cast": "Winston Duke; Black Panther; Us"
+      }
+    },
+    {
+      "id": "LWI-C032",
+      "name": "Restaurant Server",
+      "performer": "Jurnee Smollett",
+      "portrait": "character-portraits/restaurant-server.webp",
+      "fields": {
+        "Family relationship": "No established family relation",
+        "Age and era": "Historical adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A capable front-of-house worker who knows the regulars and the rhythms of service.",
+        "Personality and motivation": "Quick-thinking and observant; values respect and economic stability.",
+        "Character arc": "Shows the human cost of the sale beyond the owners.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:2, 7 (proposed)",
+        "Proposed Performer — Dream Cast": "Jurnee Smollett; Lovecraft Country; Eve’s Bayou"
+      }
+    },
+    {
+      "id": "LWI-C033",
+      "name": "Restaurant Regular",
+      "performer": "Giancarlo Esposito",
+      "portrait": "character-portraits/restaurant-regular.webp",
+      "fields": {
+        "Family relationship": "Community member; no confirmed family relation",
+        "Age and era": "Historical mature adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A familiar customer whose presence makes the restaurant feel like a neighborhood institution.",
+        "Personality and motivation": "Conversational, discerning and fond of routine.",
+        "Character arc": "Establishes the community before the business is lost.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:2 (proposed)",
+        "Proposed Performer — Dream Cast": "Giancarlo Esposito; Do the Right Thing; Breaking Bad"
+      }
+    },
+    {
+      "id": "LWI-C034",
+      "name": "Robert’s Associate",
+      "performer": "Oscar Isaac",
+      "portrait": "character-portraits/robert-associate.webp",
+      "fields": {
+        "Family relationship": "Fictional composite; no confirmed family relation",
+        "Age and era": "Historical adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed figure in Robert’s fictionalized danger storyline; period attire and exact background open.",
+        "Personality and motivation": "Controlled and persuasive; protects his own interests.",
+        "Character arc": "Raises the pressure on Robert without implying a documented crime.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:4 (proposed)",
+        "Proposed Performer — Dream Cast": "Oscar Isaac; Inside Llewyn Davis; A Most Violent Year"
+      }
+    },
+    {
+      "id": "LWI-C035",
+      "name": "Legal Contact",
+      "performer": "Laura Linney",
+      "portrait": "character-portraits/legal-contact.webp",
+      "fields": {
+        "Family relationship": "Fictional role; no confirmed family relation",
+        "Age and era": "Historical adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed professional contact in the fictionalized crisis.",
+        "Personality and motivation": "Careful, pragmatic and clear about uncertainty.",
+        "Character arc": "Makes the options and consequences intelligible; exact legal events open.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:4–5 (proposed)",
+        "Proposed Performer — Dream Cast": "Laura Linney; Ozark; The Savages"
+      }
+    },
+    {
+      "id": "LWI-C036",
+      "name": "Restaurant Buyer",
+      "performer": "Bryan Cranston",
+      "portrait": "character-portraits/restaurant-buyer.webp",
+      "fields": {
+        "Family relationship": "No established family relation",
+        "Age and era": "Historical mature adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed buyer involved in the transfer of the restaurant.",
+        "Personality and motivation": "Businesslike; interested in completing a transaction rather than judging the family.",
+        "Character arc": "Receives the keys in the scene of relinquishment.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Bryan Cranston; Breaking Bad; Trumbo"
+      }
+    },
+    {
+      "id": "LWI-C037",
+      "name": "Family Gathering Guest",
+      "performer": "Ruth Negga",
+      "portrait": "character-portraits/family-gathering-guest.webp",
+      "fields": {
+        "Family relationship": "Extended family or friend; identity pending",
+        "Age and era": "Historical adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed guest at the family gatherings, with a distinct perspective on the two couples.",
+        "Personality and motivation": "Warm and perceptive; recognizes changes without demanding explanations.",
+        "Character arc": "Provides contrast between the hopeful gathering and the later fracture.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:3, 9 (proposed)",
+        "Proposed Performer — Dream Cast": "Ruth Negga; Passing; Loving"
+      }
+    },
+    {
+      "id": "LWI-C038",
+      "name": "Restaurant Bookkeeper",
+      "performer": "Colman Domingo",
+      "portrait": "character-portraits/restaurant-bookkeeper.webp",
+      "fields": {
+        "Family relationship": "No confirmed family relation",
+        "Age and era": "Historical adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed bookkeeping role supporting the restaurant’s ordinary operations.",
+        "Personality and motivation": "Precise and discreet; wants the business to remain solvent.",
+        "Character arc": "Makes the business tangible through practical work.",
+        "Episode appearances": "3 (proposed)",
+        "Scene placement": "3:2, 7 (proposed)",
+        "Proposed Performer — Dream Cast": "Colman Domingo; Rustin; Sing Sing"
+      }
+    },
+    {
+      "id": "LWI-C039",
+      "name": "Sibling One — Mother as a Child",
+      "performer": "Amani Diggs",
+      "portrait": "character-portraits/mother-as-a-child.webp",
+      "fields": {
+        "Family relationship": "Creator’s mother in her childhood; placement among siblings pending",
+        "Age and era": "Childhood; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "One of the four next-generation siblings; individual appearance and age await family details.",
+        "Personality and motivation": "Distinct interests and voice to be developed; not defined by later hardships.",
+        "Character arc": "Experiences changing family circumstances from a child’s perspective.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:1–2 (proposed)",
+        "Proposed Performer — Dream Cast": "Amani Diggs · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C040",
+      "name": "Sibling Two",
+      "performer": "Kevin Punch II",
+      "portrait": "character-portraits/sibling-two-child.webp",
+      "fields": {
+        "Family relationship": "Creator’s aunt or uncle; identity pending",
+        "Age and era": "Childhood; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Second of the four sibling roles; identity, sex and birth order not assigned.",
+        "Personality and motivation": "Personal interests and aspirations to be established with the creator.",
+        "Character arc": "Receives an independent story rather than serving as background.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:1–4 (proposed)",
+        "Proposed Performer — Dream Cast": "Kevin Punch II · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C041",
+      "name": "Sibling Three",
+      "performer": "Karis Musongole",
+      "portrait": "character-portraits/sibling-three-child.webp",
+      "fields": {
+        "Family relationship": "Creator’s aunt or uncle; identity pending",
+        "Age and era": "Childhood; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Third sibling role; family details remain open.",
+        "Personality and motivation": "Individual humor, strengths and choices to be developed.",
+        "Character arc": "Explores how siblings respond differently to shared conditions.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:1–4 (proposed)",
+        "Proposed Performer — Dream Cast": "Karis Musongole · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C042",
+      "name": "Sibling Four",
+      "performer": "Artis Cameron Gray",
+      "portrait": "character-portraits/sibling-four-child.webp",
+      "fields": {
+        "Family relationship": "Creator’s aunt or uncle; identity pending",
+        "Age and era": "Childhood; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Fourth sibling role; family details remain open.",
+        "Personality and motivation": "Individual ambitions and relationships to be established.",
+        "Character arc": "Completes the childhood sibling ensemble.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:1–4 (proposed)",
+        "Proposed Performer — Dream Cast": "Artis Cameron Gray · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C043",
+      "name": "The Mother — Adult",
+      "performer": "Sanaa Lathan",
+      "portrait": "character-portraits/mother-adult.webp",
+      "fields": {
+        "Family relationship": "Creator’s mother",
+        "Age and era": "Adult; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "The protagonist’s mother, with a life and perspective independent of his later judgments. Physical reference pending.",
+        "Personality and motivation": "Her hopes, humor and decisions deserve their own dramatic space.",
+        "Character arc": "Moves from the sibling generation into the protagonist’s childhood.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:5–6 (proposed)",
+        "Proposed Performer — Dream Cast": "Sanaa Lathan; Love &amp; Basketball; The Best Man"
+      }
+    },
+    {
+      "id": "LWI-C044",
+      "name": "Sibling Two — Adult",
+      "performer": "Sterling K. Brown",
+      "portrait": "character-portraits/sibling-two-adult.webp",
+      "fields": {
+        "Family relationship": "Creator’s aunt or uncle; identity pending",
+        "Age and era": "Adult; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Adult continuation of Sibling Two; no invented biography or sex.",
+        "Personality and motivation": "Motivation depends on family details and the eventual script.",
+        "Character arc": "Age-specific casting slot, not a separate family member.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:3–5 (proposed)",
+        "Proposed Performer — Dream Cast": "Sterling K. Brown · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C045",
+      "name": "Sibling Three — Adult",
+      "performer": "Regina Hall",
+      "portrait": "character-portraits/sibling-three-adult.webp",
+      "fields": {
+        "Family relationship": "Creator’s aunt or uncle; identity pending",
+        "Age and era": "Adult; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Adult continuation of Sibling Three.",
+        "Personality and motivation": "Personal choices and relationships pending author review.",
+        "Character arc": "Age-specific casting slot.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:3–5 (proposed)",
+        "Proposed Performer — Dream Cast": "Regina Hall · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C046",
+      "name": "Sibling Four — Adult",
+      "performer": "Brian Tyree Henry",
+      "portrait": "character-portraits/sibling-four-adult.webp",
+      "fields": {
+        "Family relationship": "Creator’s aunt or uncle; identity pending",
+        "Age and era": "Adult; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Adult continuation of Sibling Four.",
+        "Personality and motivation": "Personal choices and relationships pending author review.",
+        "Character arc": "Age-specific casting slot.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:3–5 (proposed)",
+        "Proposed Performer — Dream Cast": "Brian Tyree Henry · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C047",
+      "name": "Young Protagonist",
+      "performer": "Juliano Valdi",
+      "portrait": "character-portraits/young-protagonist.webp",
+      "fields": {
+        "Family relationship": "Creator as a boy",
+        "Age and era": "Childhood; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A boy observing the adults around him; eventual athletic stature should inform age-appropriate casting.",
+        "Personality and motivation": "Curious and observant; developing his own understanding of security and care.",
+        "Character arc": "Early experiences echo in the adult father’s choices.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:6 (proposed)",
+        "Proposed Performer — Dream Cast": "Juliano Valdi · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C048",
+      "name": "Young Father",
+      "performer": "Yahya Abdul-Mateen II",
+      "portrait": "character-portraits/young-father.webp",
+      "fields": {
+        "Family relationship": "Creator as a young adult",
+        "Age and era": "Twenties to early thirties",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Tall athletic young man becoming a parent; age-specific portrayal of the central protagonist.",
+        "Personality and motivation": "Ambitious and affectionate, still learning the responsibilities of fatherhood.",
+        "Character arc": "Begins two distinct chapters of parenthood.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Yahya Abdul-Mateen II; Watchmen; The Trial of the Chicago 7"
+      }
+    },
+    {
+      "id": "LWI-C049",
+      "name": "Daughter’s Mother",
+      "performer": "Teyonah Parris",
+      "portrait": "character-portraits/daughter-mother.webp",
+      "fields": {
+        "Family relationship": "Mother of the creator’s daughter",
+        "Age and era": "Young adult; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A distinct parent with her own perspective; appearance and biography require author review.",
+        "Personality and motivation": "Motivations to be developed without assigning blame or inventing family history.",
+        "Character arc": "Participates in the first parenthood chapter.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Teyonah Parris; If Beale Street Could Talk; WandaVision"
+      }
+    },
+    {
+      "id": "LWI-C050",
+      "name": "Son’s Mother",
+      "performer": "Nicole Beharie",
+      "portrait": "character-portraits/son-mother.webp",
+      "fields": {
+        "Family relationship": "Mother of the creator’s son",
+        "Age and era": "Adult; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A distinct parent in the later parenthood chapter; personal details pending.",
+        "Personality and motivation": "Independent goals and relationship dynamics to be developed with care.",
+        "Character arc": "Participates in the second parenthood chapter.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Nicole Beharie; Miss Juneteenth; Sleepy Hollow"
+      }
+    },
+    {
+      "id": "LWI-C051",
+      "name": "Daughter as a Child",
+      "performer": "Nevaeh Thompson",
+      "portrait": "character-portraits/daughter-as-a-child.webp",
+      "fields": {
+        "Family relationship": "Creator’s daughter in childhood",
+        "Age and era": "Childhood; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Young daughter in the protagonist’s first parenthood chapter.",
+        "Personality and motivation": "Curiosity and individual personality to be developed independently.",
+        "Character arc": "Age-specific portrayal; may recur in flashbacks.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Nevaeh Thompson · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C052",
+      "name": "Son as a Baby",
+      "performer": "Open infant casting",
+      "portrait": "character-portraits/son-as-a-baby.webp",
+      "fields": {
+        "Family relationship": "Creator’s son in infancy",
+        "Age and era": "Infancy; dates pending",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Infant in the later parenthood chapter, if shown on screen.",
+        "Personality and motivation": "Non-speaking role; staging subject to the script and child-performer safeguards.",
+        "Character arc": "Early family image, distinct from later son portrayals.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Open infant casting"
+      }
+    },
+    {
+      "id": "LWI-C053",
+      "name": "Classroom Student",
+      "performer": "Leah Sava Jeffries",
+      "portrait": "character-portraits/classroom-student.webp",
+      "fields": {
+        "Family relationship": "Fictional student; no family relation",
+        "Age and era": "School age",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A student whose interaction with the educator reveals his teaching ability.",
+        "Personality and motivation": "Curious, initially uncertain; has a goal within the lesson.",
+        "Character arc": "Makes professional purpose visible through learning.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:8 (proposed)",
+        "Proposed Performer — Dream Cast": "Leah Sava Jeffries · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C054",
+      "name": "Teaching Colleague",
+      "performer": "Jeffrey Wright",
+      "portrait": "character-portraits/teaching-colleague.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed colleague who offers an independent professional perspective.",
+        "Personality and motivation": "Thoughtful and grounded; respects effective teaching.",
+        "Character arc": "Bridges professional achievement and later transition.",
+        "Episode appearances": "4–5 (proposed)",
+        "Scene placement": "4:8 (proposed)",
+        "Proposed Performer — Dream Cast": "Jeffrey Wright; American Fiction; The Batman"
+      }
+    },
+    {
+      "id": "LWI-C055",
+      "name": "School Administrator",
+      "performer": "Regina King",
+      "portrait": "character-portraits/school-administrator.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Mature adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed administrator who sees the educator’s contribution.",
+        "Personality and motivation": "Practical and perceptive; balances school responsibilities.",
+        "Character arc": "Supporting professional context, not a real-person biography.",
+        "Episode appearances": "4–5 (proposed)",
+        "Scene placement": "4:8 (proposed)",
+        "Proposed Performer — Dream Cast": "Regina King; If Beale Street Could Talk; Watchmen"
+      }
+    },
+    {
+      "id": "LWI-C056",
+      "name": "Neighborhood Friend",
+      "performer": "Ashton Sanders",
+      "portrait": "character-portraits/neighborhood-friend.webp",
+      "fields": {
+        "Family relationship": "Fictional composite; no confirmed relation",
+        "Age and era": "Youth or adult; exact age open",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed peer in the young protagonist’s developing world.",
+        "Personality and motivation": "Observant, independent and capable of humor.",
+        "Character arc": "Provides a viewpoint outside the immediate household; age fit to be resolved.",
+        "Episode appearances": "4 (proposed)",
+        "Scene placement": "4:6–7 (proposed)",
+        "Proposed Performer — Dream Cast": "Ashton Sanders; Moonlight; Native Son"
+      }
+    },
+    {
+      "id": "LWI-C057",
+      "name": "Son — Early Childhood",
+      "performer": "KJ Fisher",
+      "portrait": "character-portraits/son-early-childhood.webp",
+      "fields": {
+        "Family relationship": "Creator’s son as a child",
+        "Age and era": "School age",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A boy with interests and humor before illness becomes central.",
+        "Personality and motivation": "Curious, playful and individual; enjoys connection on his own terms.",
+        "Character arc": "Establishes a full life before later changes.",
+        "Episode appearances": "5 (proposed)",
+        "Scene placement": "5:1 (proposed)",
+        "Proposed Performer — Dream Cast": "KJ Fisher · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C058",
+      "name": "Adolescent Son",
+      "performer": "Lonnie Chavis",
+      "portrait": "character-portraits/adolescent-son.webp",
+      "fields": {
+        "Family relationship": "Creator’s son as a teenager",
+        "Age and era": "Adolescence; onset around fourteen in family account",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Teenage portrayal of the son; precise appearance pending.",
+        "Personality and motivation": "Wants to be understood and retain autonomy while navigating unfamiliar experiences.",
+        "Character arc": "Transitions from ordinary adolescence to seeking support.",
+        "Episode appearances": "5 (proposed)",
+        "Scene placement": "5:2–3 (proposed)",
+        "Proposed Performer — Dream Cast": "Lonnie Chavis · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C059",
+      "name": "Adult Daughter",
+      "performer": "Keke Palmer",
+      "portrait": "character-portraits/adult-daughter.webp",
+      "fields": {
+        "Family relationship": "Creator’s daughter",
+        "Age and era": "Contemporary adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A woman pursuing her own ambitions and relationships; visual reference pending.",
+        "Personality and motivation": "Independent and articulate; wants connection without surrendering dignity.",
+        "Character arc": "Develops her own story and an earned reconciliation; in the imagined finale, she gives birth to the newborn grandson, bringing the family’s story into a new generation.",
+        "Episode appearances": "5–6 (proposed)",
+        "Scene placement": "5:4 (proposed); Episode 6 birth sequence",
+        "Proposed Performer — Dream Cast": "Keke Palmer; Akeelah and the Bee; Nope"
+      }
+    },
+    {
+      "id": "LWI-C060",
+      "name": "Father’s Wife / Partner",
+      "performer": "Nia Long",
+      "portrait": "character-portraits/father-wife.webp",
+      "fields": {
+        "Family relationship": "Creator’s wife; inclusion and scenes provisional",
+        "Age and era": "Contemporary adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Proposed supporting family role during the father’s work and uncertainty.",
+        "Personality and motivation": "Has her own needs and perspective; not simply a source of encouragement.",
+        "Character arc": "Potential household perspective, subject to author approval.",
+        "Episode appearances": "5–6 (proposed)",
+        "Scene placement": "5:3, 6 (proposed)",
+        "Proposed Performer — Dream Cast": "Nia Long; The Best Man; Boyz n the Hood"
+      }
+    },
+    {
+      "id": "LWI-C061",
+      "name": "Mental Health Clinician",
+      "performer": "Mahershala Ali",
+      "portrait": "character-portraits/mental-health-clinician.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Contemporary adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed clinician involved in seeking appropriate support.",
+        "Personality and motivation": "Patient and precise; respects the son’s autonomy and avoids simplistic promises.",
+        "Character arc": "Helps communicate uncertainty and options without inventing a diagnosis.",
+        "Episode appearances": "5 (proposed)",
+        "Scene placement": "5:3 (proposed)",
+        "Proposed Performer — Dream Cast": "Mahershala Ali; Moonlight; Green Book"
+      }
+    },
+    {
+      "id": "LWI-C062",
+      "name": "Care Coordinator",
+      "performer": "Danielle Brooks",
+      "portrait": "character-portraits/care-coordinator.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Contemporary adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed coordinator supporting the son and family.",
+        "Personality and motivation": "Practical, compassionate and attentive to preferences.",
+        "Character arc": "Links immediate support to longer-term continuity of care.",
+        "Episode appearances": "5–6 (proposed)",
+        "Scene placement": "5:3, 7 (proposed)",
+        "Proposed Performer — Dream Cast": "Danielle Brooks · Portrait inspiration; Additional suggestion: Uzo Aduba; Orange Is the New Black; In Treatment"
+      }
+    },
+    {
+      "id": "LWI-C063",
+      "name": "Son’s Peer",
+      "performer": "Jharrel Jerome",
+      "portrait": "character-portraits/sons-peer.webp",
+      "fields": {
+        "Family relationship": "Fictional peer; no confirmed family relation",
+        "Age and era": "Young adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed peer for a residential-care interaction; identity and scene not final.",
+        "Personality and motivation": "Has a separate life and interests; offers connection without being defined by a diagnosis.",
+        "Character arc": "Potential recurring human connection in the care setting.",
+        "Episode appearances": "5–6 (proposed)",
+        "Scene placement": "5:7 (proposed)",
+        "Proposed Performer — Dream Cast": "Jharrel Jerome; When They See Us; Moonlight"
+      }
+    },
+    {
+      "id": "LWI-C064",
+      "name": "Entrepreneurial Contact",
+      "performer": "Sterling K. Brown",
+      "portrait": "character-portraits/entrepreneurial-contact.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Contemporary adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed professional contact encountered during the father’s creative work.",
+        "Personality and motivation": "Discerning and constructive; asks practical questions about an unfinished idea.",
+        "Character arc": "Represents uncertainty and opportunity rather than guaranteed success.",
+        "Episode appearances": "5–6 (proposed)",
+        "Scene placement": "5:6 (proposed)",
+        "Proposed Performer — Dream Cast": "Sterling K. Brown; This Is Us; American Fiction"
+      }
+    },
+    {
+      "id": "LWI-C065",
+      "name": "Daughter’s Friend",
+      "performer": "Ayo Edebiri",
+      "portrait": "character-portraits/daughters-friend.webp",
+      "fields": {
+        "Family relationship": "Fictional friend; no family relation",
+        "Age and era": "Contemporary adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed friend in the daughter’s independent storyline.",
+        "Personality and motivation": "Witty and candid; listens without speaking for the daughter.",
+        "Character arc": "Allows the daughter a world beyond her father.",
+        "Episode appearances": "5 (proposed)",
+        "Scene placement": "5:4 (proposed)",
+        "Proposed Performer — Dream Cast": "Ayo Edebiri; The Bear; Bottoms"
+      }
+    },
+    {
+      "id": "LWI-C066",
+      "name": "Former Student — Adult",
+      "performer": "Dominique Thorne",
+      "portrait": "character-portraits/former-student-adult.webp",
+      "fields": {
+        "Family relationship": "Fictional former student; no family relation",
+        "Age and era": "Contemporary young adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Proposed adult continuation of the classroom student if the later script calls for it.",
+        "Personality and motivation": "Has independent ambitions and a perspective on education.",
+        "Character arc": "Optional echo of the father’s teaching years.",
+        "Episode appearances": "5 (proposed)",
+        "Scene placement": "5:5 (proposed)",
+        "Proposed Performer — Dream Cast": "Dominique Thorne · Portrait inspiration"
+      }
+    },
+    {
+      "id": "LWI-C067",
+      "name": "Future Father",
+      "performer": "Rick Fox; Idris Elba remains an alternative",
+      "portrait": "character-portraits/future-father.webp",
+      "fields": {
+        "Family relationship": "Creator in the imagined future",
+        "Age and era": "Older adult; future age open",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Age-progressed version of the present-day father, not a new family member.",
+        "Personality and motivation": "Protective and reflective; wants durable care rather than control.",
+        "Character arc": "Realizes an imagined legacy while remaining alive for the final birth.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:1–7 (proposed)",
+        "Proposed Performer — Dream Cast": "Rick Fox; Idris Elba remains an alternative; He Got Game; Oz / Luther; The Wire"
+      }
+    },
+    {
+      "id": "LWI-C068",
+      "name": "Enterprise Partner",
+      "performer": "Don Cheadle",
+      "portrait": "character-portraits/enterprise-partner.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed business partner helping make the future enterprise plausible.",
+        "Personality and motivation": "Strategic and careful; values a sustainable agreement.",
+        "Character arc": "Supports the imagined business success, not a claim of actual events.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:1 (proposed)",
+        "Proposed Performer — Dream Cast": "Don Cheadle; Hotel Rwanda; House of Lies"
+      }
+    },
+    {
+      "id": "LWI-C069",
+      "name": "Trust / Estate Attorney",
+      "performer": "Viola Davis — alternate only; Alfre Woodard preferred",
+      "portrait": "character-portraits/trust-estate-attorney.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A qualified fictional attorney helping structure the father’s long-term plan.",
+        "Personality and motivation": "Clear, thoughtful and precise about limits.",
+        "Character arc": "Turns intentions into a proposed legal framework without guarantees.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:2 (proposed)",
+        "Proposed Performer — Dream Cast": "Viola Davis — alternate only; Alfre Woodard preferred; Clemency; Cross Creek"
+      }
+    },
+    {
+      "id": "LWI-C070",
+      "name": "Financial / Trust Adviser",
+      "performer": "David Oyelowo",
+      "portrait": "character-portraits/financial-adviser.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed adviser addressing sustainable financial support.",
+        "Personality and motivation": "Methodical and attentive to the beneficiary’s interests.",
+        "Character arc": "Helps explain long-term planning in practical terms.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:2 (proposed)",
+        "Proposed Performer — Dream Cast": "David Oyelowo; Selma; The Butler"
+      }
+    },
+    {
+      "id": "LWI-C071",
+      "name": "Independent Care Advocate",
+      "performer": "Danai Gurira",
+      "portrait": "character-portraits/independent-care-advocate.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed advocate focused on the son’s individual preferences.",
+        "Personality and motivation": "Direct and empathetic; champions choice rather than compliance.",
+        "Character arc": "Demonstrates the son’s agency within a durable care structure.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:2, 5 (proposed)",
+        "Proposed Performer — Dream Cast": "Danai Gurira; Black Panther; The Walking Dead"
+      }
+    },
+    {
+      "id": "LWI-C072",
+      "name": "Support Professional",
+      "performer": "Da’Vine Joy Randolph",
+      "portrait": "character-portraits/support-professional.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed direct-support worker in the functioning care arrangement.",
+        "Personality and motivation": "Warm and dependable; treats ordinary preferences with respect.",
+        "Character arc": "Shows care working without the father’s constant intervention.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:3, 5 (proposed)",
+        "Proposed Performer — Dream Cast": "Da’Vine Joy Randolph · Portrait inspiration; Additional suggestion: Brian Tyree Henry; Causeway; Atlanta"
+      }
+    },
+    {
+      "id": "LWI-C073",
+      "name": "Daughter’s Birth Support Person",
+      "performer": "Trevante Rhodes",
+      "portrait": "character-portraits/birth-support-person.webp",
+      "fields": {
+        "Family relationship": "Relationship pending; no assigned family status",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "Proposed chosen support person at the birth; relationship and gender not yet established.",
+        "Personality and motivation": "Reassuring and attentive to the mother’s wishes.",
+        "Character arc": "Supports the daughter without displacing her agency.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:6–7 (proposed)",
+        "Proposed Performer — Dream Cast": "Trevante Rhodes; Provisional performer; review overlap with other roles."
+      }
+    },
+    {
+      "id": "LWI-C074",
+      "name": "Obstetric Clinician",
+      "performer": "Sandra Oh",
+      "portrait": "character-portraits/obstetric-clinician.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed clinician attending the birth.",
+        "Personality and motivation": "Calm, focused and responsive to the mother.",
+        "Character arc": "Supports safe, respectful staging of the birth.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:6 (proposed)",
+        "Proposed Performer — Dream Cast": "Sandra Oh; Grey’s Anatomy; Killing Eve"
+      }
+    },
+    {
+      "id": "LWI-C075",
+      "name": "Birth Nurse",
+      "performer": "Wunmi Mosaku",
+      "portrait": "character-portraits/birth-nurse.webp",
+      "fields": {
+        "Family relationship": "Fictional professional; no family relation",
+        "Age and era": "Imagined future adult",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A proposed nurse assisting during labor and first contact.",
+        "Personality and motivation": "Steady and attentive; communicates through practical care.",
+        "Character arc": "Echoes the earlier birth through contrasting circumstances.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:6 (proposed)",
+        "Proposed Performer — Dream Cast": "Wunmi Mosaku; His House; Lovecraft Country"
+      }
+    },
+    {
+      "id": "LWI-C076",
+      "name": "Newborn Grandson",
+      "performer": "Open infant casting",
+      "portrait": "character-portraits/newborn-grandson.webp",
+      "fields": {
+        "Family relationship": "Creator’s imagined future grandson",
+        "Age and era": "Newborn",
+        "Birth year": "Not confirmed / fictional role",
+        "Physical appearance and background": "A beautiful brown newborn welcomed by the family; no claim about a real future child.",
+        "Personality and motivation": "Non-speaking role; no symbolic burden of redeeming prior generations.",
+        "Character arc": "Final image of welcome, connection and possibility.",
+        "Episode appearances": "6 (proposed)",
+        "Scene placement": "6:6–7 (proposed)",
+        "Proposed Performer — Dream Cast": "Open infant casting"
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "master-story",
+      "files": [
+        "index.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "novel",
+      "files": [],
+      "status": "pending"
+    },
+    {
+      "id": "screenplays",
+      "files": [
+        "pilot-script.html",
+        "episode-02-script.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "episodes",
+      "files": [
+        "episode-01.html",
+        "episode-02.html",
+        "episode-03.html",
+        "episode-04.html",
+        "episode-05.html",
+        "episode-06.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "characters",
+      "files": [
+        "characters-color.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "relationships",
+      "files": [
+        "story-experience/relationships.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "timeline",
+      "files": [
+        "index.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "bible",
+      "files": [
+        "series-bible.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "continuity",
+      "files": [
+        "continuity-ledger.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "visual-story",
+      "files": [
+        "story-experience/story-data.js",
+        "story-experience/index.html",
+        "story-experience/episode-01.html",
+        "story-experience/episode-02.html",
+        "story-experience/episode-03.html",
+        "story-experience/episode-04.html",
+        "story-experience/episode-05.html",
+        "story-experience/episode-06.html",
+        "story-experience/featured-scenes.html",
+        "story-experience/revelations.html",
+        "story-experience/art-direction.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "soundtrack",
+      "files": [
+        "index.html",
+        "characters-color.html",
+        "assets/episode-shell.js"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "pitch",
+      "files": [
+        "producer-pitch-deck.html"
+      ],
+      "status": "existing"
+    },
+    {
+      "id": "brief",
+      "files": [
+        "story-brief.html"
+      ],
+      "status": "existing"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "LWI-E01",
+      "outline": "episode-01.html",
+      "script": "pilot-script.html"
+    },
+    {
+      "id": "LWI-E02",
+      "outline": "episode-02.html",
+      "script": "episode-02-script.html"
+    },
+    {
+      "id": "LWI-E03",
+      "outline": "episode-03.html",
+      "script": null
+    },
+    {
+      "id": "LWI-E04",
+      "outline": "episode-04.html",
+      "script": null
+    },
+    {
+      "id": "LWI-E05",
+      "outline": "episode-05.html",
+      "script": null
+    },
+    {
+      "id": "LWI-E06",
+      "outline": "episode-06.html",
+      "script": null
+    }
+  ],
+  "revisionLog": [],
+  "conflicts": [
+    {
+      "area": "visual-story",
+      "description": "Alternative Bennett-family treatment in story-experience/story-data.js; do not merge without approval."
+    }
+  ]
+}
