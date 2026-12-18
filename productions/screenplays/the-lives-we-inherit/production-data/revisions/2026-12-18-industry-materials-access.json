@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-18",
+  "change": "Add prominent Industry Inquiries & Project Materials access within Materials and a dedicated project-document/contact section; preserve the cinematic entrance.",
+  "approval": "User: Okay, go ahead and put that on the site.",
+  "recordIds": [
+    "LWI-E01"
+  ],
+  "recordScope": "LWI-E01 is the existing pilot linked by the new access section; its content is unchanged.",
+  "areas": {
+    "master-story": {
+      "status": "changed",
+      "reason": "Industry access and presentation only; story sections and cinematic entrance preserved.",
+      "files": [
+        "index.html"
+      ]
+    },
+    "novel": {
+      "status": "unaffected",
+      "reason": "No novel text or publication plan changed."
+    },
+    "screenplays": {
+      "status": "unaffected",
+      "reason": "Existing pilot linked; no dialogue, scenes or script text changed."
+    },
+    "episodes": {
+      "status": "unaffected",
+      "reason": "Existing Season One outline linked; no episode content changed."
+    },
+    "characters": {
+      "status": "unaffected",
+      "reason": "No character records, names, casting concepts or portraits changed."
+    },
+    "relationships": {
+      "status": "unaffected",
+      "reason": "No family relationships or identity groups changed."
+    },
+    "timeline": {
+      "status": "unaffected",
+      "reason": "No dates, eras or chronology changed."
+    },
+    "bible": {
+      "status": "unaffected",
+      "reason": "Existing series bible linked without edits."
+    },
+    "continuity": {
+      "status": "unaffected",
+      "reason": "No canon facts or continuity decisions changed."
+    },
+    "visual-story": {
+      "status": "unaffected",
+      "reason": "No visual-story alternative treatment or story assets changed."
+    },
+    "soundtrack": {
+      "status": "unaffected",
+      "reason": "No cues, audio files or playback logic changed."
+    },
+    "pitch": {
+      "status": "unaffected",
+      "reason": "Existing pitch deck linked without changing its text."
+    },
+    "brief": {
+      "status": "unaffected",
+      "reason": "No story-brief text changed."
+    }
+  }
+}
